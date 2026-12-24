@@ -46,7 +46,7 @@ These differences are catered for in various ways as discussed below.
 
 ## Name Mangling
 
-When `⎕JSON` converts APL data to a JSON document, a namespace member whose name begins with `⍙` is assumed to carry a name that [import](json-import.md#name-mangling) mangled, and the mangling is reversed. The leading `⍙` is dropped, and each `⍙NNN⍙` group is replaced by the character with [decimal Unicode code point](ucs.md#monadic-ucs) `NNN`.
+When `⎕JSON` converts APL data to a JSON document, a namespace member whose name begins with `⍙` is assumed to carry a name that [import](json-import.md#name-mangling) mangled, and the mangling is reversed. The leading `⍙` is dropped, and each `⍙NNN⍙` group is replaced by the character with [decimal Unicode code point](ucs-monadic.md) `NNN`.
 
 <h3 class="example">Example</h3>
 
