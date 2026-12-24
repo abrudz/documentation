@@ -190,7 +190,8 @@ These are tools to convert between common representations of data.
 |[`⎕JSON`](json-import.md) |Import JSON                                         |Ambivalent function|
 |[`⎕JSON`](json-export.md) |Export JSON                                         |Ambivalent function|
 |[`⎕TS`](ts.md)      |Timestamp                                          |Constant|
-|[`⎕UCS`](ucs.md)  |Unicode Convert                                      |Ambivalent function|
+|[`⎕UCS`](ucs-monadic.md)|Convert Unicode Code Point|Monadic function|
+|[`⎕UCS`](ucs-dyadic.md)|Convert Unicode Representation|Dyadic function|
 |[`⎕VFI`](vfi.md)  |Verify and Fix numeric                               |Ambivalent function|
 |[`⎕XML`](xml-import.md)  |Import XML                                           |Ambivalent function|
 |[`⎕XML`](xml-export.md)  |Export XML                                           |Ambivalent function|
