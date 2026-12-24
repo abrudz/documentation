@@ -51,7 +51,7 @@ search:
 |[`⎕EM`](../em.md)       |Event Messages                                  |Monadic function|
 |[`⎕EN`](../en.md)       |Event Number          |Constant|
 |[`⎕EX`](../ex.md)     |Expunge Objects         |Monadic function|
-|[`⎕EXCEPTION`](../exception.md)|Reports the most recent Microsoft .NET Exception|Reference|
+|[`⎕EXCEPTION`](../exception.md)|.NET Exception|Reference|
 |[`⎕EXPORT`](../export-monadic.md)|Query Export Type    |Monadic function|
 |[`⎕EXPORT`](../export-dyadic.md)|Set Export Type      |Dyadic function|
 |[`⎕FAPPEND`](../fappend.md) |Append a component to File |Dyadic function|
