@@ -20,10 +20,10 @@ This is a system constant: a 4-item integer vector that identifies the user and 
 
 |Item |Content|
 |-----|-------|
-|`1⊃R`|The [user number](#user-number)|
-|`2⊃R`|Compute time: the processor time that the session has used|
-|`3⊃R`|Connect time: the time since the session started|
-|`4⊃R`|Keying time: the time that the session has spent waiting for input from the keyboard|
+|`R[1]`|The [user number](#user-number)|
+|`R[2]`|Compute time: the processor time that the session has used|
+|`R[3]`|Connect time: the time since the session started|
+|`R[4]`|Keying time: the time that the session has spent waiting for input from the keyboard|
 
 The times are in milliseconds. They relate to the session, so clearing the workspace or loading another one does not reset them. Future releases might add items to `R`.
 
@@ -44,7 +44,7 @@ Subtracting an earlier value of `⎕AI` from a later one shows how much each tim
 
 The user number identifies the user to the [access control](../../programming-reference-guide/component-files/component-files.md#user-number) of component files.
 
-Under Microsoft Windows, the user number is the value of the [**aplnid**](../../dyalog-configuration-guide/configuration-parameters/aplnid.md) configuration parameter, or `0` if that is not set.
+Under Microsoft Windows, the user number is the value of the [**aplnid**](../../windows-installation-and-configuration-guide/configuration-parameters/aplnid.md) configuration parameter, or `0` if that is not set.
 
 Under Unix, the user number is the [real user identifier](https://en.wikipedia.org/wiki/User_identifier#Real_user_ID) (UID) of the interpreter's process.
 
