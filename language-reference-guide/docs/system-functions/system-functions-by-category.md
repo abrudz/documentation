@@ -375,6 +375,7 @@ These are relevant only for the Classic (non-Unicode) edition and dealing with i
 |[`⎕Ⓐ` or `⎕Á`](underscored-alphabetic-characters.md) |Underscored Alphabetic Characters[†](#archaic-and-deprecated)|Constant|
 |[`⎕AV`](av.md)   |Atomic Vector[†](#archaic-and-deprecated)|Constant|
 |[`⎕AVU`](avu.md)  |Atomic Vector - Unicode[†](#archaic-and-deprecated)|Variable|
+|[`⎕Á`](underscored-alphabetic-characters.md) |Underscored Uppercase Alphabet|Constant|
 
 ## Archaic and Deprecated
 
