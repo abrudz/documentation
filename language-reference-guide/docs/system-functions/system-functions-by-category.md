@@ -435,6 +435,8 @@ These are archaic or deprecated facilities that are retained for backwards compa
 |[`⎕CMD`](cmd-dyadic.md)  |Start a Windows Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
 |[`⎕EXPORT`](export-monadic.md)|Query Export Type    |Monadic function|Use full (absolute or relative) namespace paths|
 |[`⎕EXPORT`](export-dyadic.md)|Set Export Type      |Dyadic function|Use full (absolute or relative) namespace paths|
+|[`⎕XT`](xt-monadic.md)   |Query External Variable  |Monadic function|`⎕MAP` or [component files](../../programming-reference-guide/introduction/component-files.md)|
+|[`⎕XT`](xt-dyadic.md)   |Associate External Variable|Dyadic function|`⎕MAP` or [component files](../../programming-reference-guide/introduction/component-files.md)|
 
 ## System Variables
 
