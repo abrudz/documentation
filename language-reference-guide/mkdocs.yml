@@ -328,7 +328,7 @@ nav:
           - '<code>⎕DL</code>: Delay': system-functions/dl.md
           - '<code>⎕DM</code>: Diagnostic Message': system-functions/dm.md
           - '<code>⎕DMX</code>: Extended Diagnostic Message': system-functions/dmx.md
-          - '<code>⎕DQ</code>: Dequeue Events': system-functions/dq.md
+          - '<code>⎕DQ</code>: Dequeue and Process Events': system-functions/dq.md
           - '<code>⎕DR</code>: Query Data Representation': system-functions/dr-monadic.md
           - '<code>⎕DR</code>: Transform Data Representation': system-functions/dr-dyadic.md
           - '<code>⎕DT</code>: Datetime': system-functions/dt.md
