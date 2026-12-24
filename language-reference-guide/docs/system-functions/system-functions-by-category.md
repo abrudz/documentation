@@ -439,6 +439,8 @@ These are archaic or deprecated facilities that are retained for backwards compa
 |[`⎕EXPORT`](export-dyadic.md)|Set Export Type      |Dyadic function|Use full (absolute or relative) namespace paths|
 |[`⎕XT`](xt-monadic.md)   |Query External Variable  |Monadic function|`⎕MAP` or [component files](../../programming-reference-guide/introduction/component-files.md)|
 |[`⎕XT`](xt-dyadic.md)   |Associate External Variable|Dyadic function|`⎕MAP` or [component files](../../programming-reference-guide/introduction/component-files.md)|
+|[`⎕SH`](sh-monadic.md)   |Call Unix Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
+|[`⎕SH`](sh-dyadic.md)   |Start a Unix Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
 
 ## System Variables
 
