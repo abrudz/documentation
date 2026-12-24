@@ -377,6 +377,9 @@ These are relevant only for the Classic (non-Unicode) edition and dealing with i
 |[`⎕AV`](av.md)   |Atomic Vector[†](#archaic-and-deprecated)|Constant|
 |[`⎕AVU`](avu.md)  |Atomic Vector - Unicode[†](#archaic-and-deprecated)|Variable|
 |[`⎕Á`](underscored-alphabetic-characters.md) |Underscored Uppercase Alphabet|Constant|
+|[`⎕NXLATE`](nxlate-monadic.md)  |Query Native File Translation Vector|Monadic function|
+|[`⎕NXLATE`](nxlate-dyadic.md)  |Set Native File Translation Vector|Dyadic function|
+|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping   |Variable|
 
 ## Archaic and Deprecated
 
@@ -432,6 +435,7 @@ A system variable can never be undefined. Default values are assigned to all sys
 |Name           |Description                               |Scope      |
 |---------------|-----------------------------------------|-----------|
 |[`⎕AVU`](avu.md)  |Atomic Vector – Unicode[†](#archaic-and-deprecated)|Namespace  |
+|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping        |Namespace  |
 |[`⎕CT`](ct.md)    |Comparison Tolerance                |Namespace  |
 |[`⎕DCT`](dct.md)  |Decimal Comparison Tolerance              |Namespace  |
 |[`⎕DIV`](div.md)  |Division Method                     |Namespace  |
