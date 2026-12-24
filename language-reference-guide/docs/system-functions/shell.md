@@ -78,7 +78,7 @@ A stream is a connection between the process and some resource, such as a file, 
 
 The StreamData and StreamIds vectors have the same length. The StreamIds are always sorted in ascending order. Each index describes one collected output stream; StreamIds contains the integer stream IDs, and the elements of StreamData depend on how the output is collected (see the [`Output`](#variant-option-output) variant).
 
-By default, `⊃⊃⎕SHELL cmd` returns a vector of character vectors representing the lines of the collected output text from the child process (both standard output and standard error).
+By default, `1⊃1⊃⎕SHELL cmd` returns a vector of character vectors representing the lines of the collected output text from the child process (both standard output and standard error).
 
 ### Exit Reasons
 
@@ -310,7 +310,7 @@ The default depends on the operating-system:
 !!! windows "Dyalog on Microsoft Windows"
     This option only has an effect on Microsoft Windows; it is ignored on other operating systems.
 
-The `Window` variant option specifies the initial window mode. The value must be a character vector containing one of the initial window parameters described on [`⎕CMD`](execute-windows-command.md#starting-a-windows-program).
+The `Window` variant option specifies the initial window mode. The value must be a character vector containing one of the initial window parameters described on [`⎕CMD`](cmd-monadic.md#window-modes).
 
 The default is `'Hidden'`.
 

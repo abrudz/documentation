@@ -413,6 +413,8 @@ These are archaic or deprecated facilities that are retained for backwards compa
 |[`⎕XT`](set-external-variable.md)   |Associate External variable|Dyadic function|[`⎕MAP`](map.md) or [component files](../../programming-reference-guide/introduction/component-files.md)|
 |[`⎕AT`](at-monadic.md)|Object Attributes for Dyalog|Monadic function|`⎕ATX` supports many more attributes|
 |[`⎕AT`](at-dyadic.md)|Object Attributes for APL2|Dyadic function|`⎕ATX` supports many more attributes|
+|[`⎕CMD`](cmd-monadic.md)  |Call Windows Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
+|[`⎕CMD`](cmd-dyadic.md)  |Start a Windows Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
 
 ## System Variables
 
