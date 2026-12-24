@@ -35,7 +35,7 @@ search:
 |[`⎕CT`](../ct.md) |Comparison Tolerance         |Variable|
 |[`⎕CY`](../cy-monadic.md)      |Copy Definitions from Workspace|Monadic function|
 |[`⎕CY`](../cy-dyadic.md)      |Copy Objects from Workspace|Dyadic function|
-|[`⎕D`](../d.md)   |Digits                          |Variable|
+|[`⎕D`](../d.md)   |Digits                          |Constant|
 |[`⎕DCT`](../dct.md)|Decimal Comp Tolerance      |Variable|
 |[`⎕DF`](../df.md)       |Display Format |Monadic function|
 |[`⎕DIV`](../div.md)|Division Behaviour          |Variable|
