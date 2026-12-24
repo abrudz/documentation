@@ -55,8 +55,8 @@ search:
 |[`⎕EXPORT`](../export-monadic.md)|Query Export Type    |Monadic function|
 |[`⎕EXPORT`](../export-dyadic.md)|Set Export Type      |Dyadic function|
 |[`⎕FAPPEND`](../fappend.md) |Append Component to File   |Dyadic function|
-|[`⎕FAVAIL`](../favail.md)  |File system Availability   |Constant|
-|[`⎕FCHK`](../fchk.md)    |File Check and Repair      |Ambivalent function|
+|[`⎕FAVAIL`](../favail.md)  |Component File System Availability|Constant|
+|[`⎕FCHK`](../fchk.md)    |Check/Repair Component File|Ambivalent function|
 |[`⎕FCOPY`](../fcopy.md)   |Copy Component File        |Dyadic function|
 |[`⎕FCREATE`](../fcreate.md) |Create Component File      |Dyadic function|
 |[`⎕FDROP`](../fdrop.md)   |Drop Components            |Monadic function|
@@ -69,7 +69,7 @@ search:
 |[`⎕FNUMS`](../fnums.md)   |Component File Tie Numbers |Constant|
 |[`⎕FMT`](../fmt-monadic.md)  |Resolve Display Format                    |Monadic function|
 |[`⎕FMT`](../fmt-dyadic.md)  |Format Array                               |Dyadic function|
-|[`⎕FPROPS`](../fprops.md)  |File Properties            |Dyadic function|
+|[`⎕FPROPS`](../fprops.md)  |Component File Properties  |Dyadic function|
 |[`⎕FR`](../fr.md) |Floating-Point Representation|Variable|
 |[`⎕FRDAC`](../frdac.md)   |Read File Access Matrix    |Monadic function|
 |[`⎕FRDCI`](../frdci.md)   |Read Component Information |Monadic function|

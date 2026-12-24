@@ -341,8 +341,8 @@ nav:
           - '<code>⎕EXPORT</code>: Query Export Type': system-functions/export-monadic.md
           - '<code>⎕EXPORT</code>: Set Export Type': system-functions/export-dyadic.md
           - '<code>⎕FAPPEND</code>: Append Component to File': system-functions/fappend.md
-          - '<code>⎕FAVAIL</code>: File System Available': system-functions/favail.md
-          - '<code>⎕FCHK</code>: File Check and Repair': system-functions/fchk.md
+          - '<code>⎕FAVAIL</code>: Component File System Availability': system-functions/favail.md
+          - '<code>⎕FCHK</code>: Check/Repair Component File': system-functions/fchk.md
           - '<code>⎕FCOPY</code>: Copy Component File': system-functions/fcopy.md
           - '<code>⎕FCREATE</code>: Create Component File': system-functions/fcreate.md
           - '<code>⎕FDROP</code>: Drop Components': system-functions/fdrop.md
@@ -355,7 +355,7 @@ nav:
           - '<code>⎕FNUMS</code>: Component File Tie Numbers': system-functions/fnums.md
           - '<code>⎕FMT</code>: Resolve Display Format': system-functions/fmt-monadic.md
           - '<code>⎕FMT</code>: Format Array': system-functions/fmt-dyadic.md
-          - '<code>⎕FPROPS</code>: File Properties': system-functions/fprops.md
+          - '<code>⎕FPROPS</code>: Component File Properties': system-functions/fprops.md
           - '<code>⎕FR</code>: Floating Point Representation': system-functions/fr.md
           - '<code>⎕FRDAC</code>: Read File Access Matrix': system-functions/frdac.md
           - '<code>⎕FRDCI</code>: Read Component Information': system-functions/frdci.md
