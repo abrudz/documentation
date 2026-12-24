@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕EXCEPTION: Exception - Language Reference Guide</title>
+        <title>⎕EXCEPTION: .NET Exception - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#exception-rexception" class="md-skip">
+        <a href="#net-exception-rexception" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕EXCEPTION</code>: Exception
+              <code>⎕EXCEPTION</code>: .NET Exception
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9358,7 +9390,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9388,6 +9420,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕EXCEPTION</code>: .NET Exception
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -9395,7 +9445,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9404,6 +9454,154 @@
   
 
       </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#members" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Members
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Members">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#helplink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HelpLink
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hresult" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HResult
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#innerexception" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        InnerException
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stacktrace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StackTrace
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#targetsite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TargetSite
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exceptions-as-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exceptions as Events
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#display-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Display Form
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -9480,7 +9678,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9508,7 +9706,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9536,7 +9734,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9564,7 +9762,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9592,7 +9790,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9620,7 +9818,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9648,7 +9846,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9676,7 +9874,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9704,7 +9902,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9760,7 +9958,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9837,62 +10091,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -9900,7 +10098,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -9956,7 +10154,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -9984,7 +10182,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10012,7 +10210,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10040,7 +10238,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10068,7 +10266,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10145,34 +10371,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10180,7 +10378,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10208,7 +10406,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10236,7 +10434,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10264,7 +10462,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11272,7 +11470,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13204,7 +13402,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13561,14 +13759,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13680,7 +13906,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14009,14 +14235,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14037,14 +14263,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15223,6 +15449,141 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#members" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Members
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Members">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#helplink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HelpLink
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hresult" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HResult
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#innerexception" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        InnerException
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#message" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Message
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Source
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stacktrace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        StackTrace
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#targetsite" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TargetSite
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exceptions-as-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exceptions as Events
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#display-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Display Form
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -15304,46 +15665,92 @@
 
 
 
-<h1 id="exception-rexception"><span>Exception</span> <code>R←⎕EXCEPTION</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<p>This is a system object that identifies the most recent <em>Exception</em> thrown by a Microsoft .NET object.</p>
-<p><code>⎕EXCEPTION</code> derives from the Microsoft .NET class System.Exception. Among its properties are the following, all of which are strings:</p>
-<table>
-<tbody>
-<tr>
-<td><code>Source</code></td>
-<td>The name of the .NET namespace in which the exception was generated</td>
-</tr>
-<tr>
-<td><code>StackTrace</code></td>
-<td>The calling stack</td>
-</tr>
-<tr>
-<td><code>Message</code></td>
-<td>The error message</td>
-</tr>
-</tbody>
-</table>
-<p></p><pre class="highlight"><code class="language-apl">      ⎕USING←'System'
+<h1 id="net-exception-rexception"><span>.NET Exception</span> <code>R←⎕EXCEPTION</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This is a system constant that refers to the most recent exception thrown by a Microsoft .NET object. The exception is an instance of the <a href="../../dotnet-interface-guide/dotnet-classes/index.md">.NET class</a> <code>System.Exception</code>, or of a class derived from it.</p>
+<h2 class="example">Example</h2>
+
+<pre class="highlight"><code class="language-apl">      ⎕USING←'System'
       DT←⎕NEW DateTime (100000 0 0)
 EXCEPTION: Year, Month, and Day parameters describe an un-representable DateTime.
       DT←⎕NEW DateTime(100000 0 0)
-     ∧
-      ⎕EN
-90</code></pre>
-<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.Message
+         ∧
+      ⎕EXCEPTION.Message
 Year, Month, and Day parameters describe an un-representable DateTime.
+      ⎕EXCEPTION.GetType.FullName
+System.ArgumentOutOfRangeException</code></pre>
+<h2 id="members">Members</h2>
+<p>The members of <code>R</code> are the properties and methods of its class. The properties that every exception has are described in these sections, and a derived class can add others, such as <code>ParamName</code> for <code>System.ArgumentOutOfRangeException</code>. Before any exception, and after <a href="../signal-reset/"><code>⎕SIGNAL 0</code></a> or <a href="../../system-commands/reset/"><code>)RESET</code></a>, <code>R</code> is a .NET null, which has no members. The examples in these sections continue the opening example.</p>
+<h3 id="data"><code>Data</code></h3>
+<p><code>Data</code> is a dictionary of further information about the exception, which is often empty.</p>
+<h4 class="example">Example</h4>
 
-      ⎕EXCEPTION.Source
-mscorlib
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.Data.Count
+0</code></pre>
+<h3 id="helplink"><code>HelpLink</code></h3>
+<p><code>HelpLink</code> is the address of a help file or web page about the exception, as a character vector, or <a href="../null/"><code>⎕NULL</code></a> if there is none.</p>
+<h4 class="example">Example</h4>
 
-      ⎕EXCEPTION.StackTrace
-   at System.DateTime.DateToTicks(Int32 year,
-                                  Int32 month, Int32 day)
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.HelpLink
+[Null]</code></pre>
+<h3 id="hresult"><code>HResult</code></h3>
+<p><code>HResult</code> is the numeric code of the exception, as an integer.</p>
+<h4 class="example">Example</h4>
 
-   at System.DateTime..ctor(Int32 year,
-                            Int32 month, Int32 day)</code></pre>
-<p>Similarly to GUI objects, <code>⎕EXCEPTION</code> is not preserved across a save/load cycle if the workspace is loaded in a different interpreter.</p>
-<p>The value of this system constant can be reset using <a href="../signal-reset/"><code>⎕SIGNAL</code></a>.</p>
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.HResult
+¯2146233086</code></pre>
+<h3 id="innerexception"><code>InnerException</code></h3>
+<p><code>InnerException</code> is the exception that caused this exception, or <code>⎕NULL</code> if there is none.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.InnerException
+[Null]</code></pre>
+<h3 id="message"><code>Message</code></h3>
+<p><code>Message</code> is the message that describes the exception, as a character vector. The Session reports the error with <code>Message</code> after the event message <code>EXCEPTION</code> and a colon.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.Message
+Year, Month, and Day parameters describe an un-representable DateTime.</code></pre>
+<h3 id="source"><code>Source</code></h3>
+<p><code>Source</code> is the name of the application or object that caused the exception, as a character vector. Unless it is set when the exception is thrown, it is the name of the assembly in which the exception was thrown.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.Source
+System.Private.CoreLib</code></pre>
+<h3 id="stacktrace"><code>StackTrace</code></h3>
+<p><code>StackTrace</code> is the .NET call stack at the point where the exception was thrown, as a character vector, with the calls separated by line feeds.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.StackTrace
+   at System.DateTime..ctor(Int32 year, Int32 month, Int32 day)
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Constructor(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)</code></pre>
+<h3 id="targetsite"><code>TargetSite</code></h3>
+<p><code>TargetSite</code> is the method that threw the exception, as an instance of the .NET class <code>System.Reflection.MethodBase</code>.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION.TargetSite.Name
+ThrowArgumentOutOfRange_BadYearMonthDay</code></pre>
+<h2 id="exceptions-as-events">Exceptions as Events</h2>
+<p>A .NET exception is event <code>90</code>. When one is thrown, <a href="../dmx/#en"><code>⎕DMX.EN</code></a> is <code>90</code>, and <a href="../dmx/#message"><code>⎕DMX.Message</code></a> refers to <code>⎕EXCEPTION</code>:</p>
+<pre class="highlight"><code class="language-apl">      ⎕DMX.EN
+90
+      ⎕DMX
+ EM       EXCEPTION
+ Message  A .NET exception has occurred. Check ⎕EXCEPTION for details</code></pre>
+<p><a href="../signal-default/#net-exceptions"><code>⎕SIGNAL</code></a> with event number <code>90</code> and an exception object as its left argument throws that exception, which <code>⎕EXCEPTION</code> then refers to.</p>
+<p><code>⎕EXCEPTION</code> is not preserved when a workspace is saved and then loaded in another interpreter session.</p>
+<h2 id="display-form">Display Form</h2>
+<p><code>⎕EXCEPTION</code> is displayed as the result of its <code>ToString</code> method, which gives the name of its class and its <a href="#message"><code>Message</code></a>, followed by its <a href="#stacktrace"><code>StackTrace</code></a>. Before any exception, <code>⎕EXCEPTION</code> is a .NET null, which is displayed as <code>(NULL)</code>.</p>
+<h3 class="example">Example</h3>
+
+<pre class="highlight"><code class="language-apl">      ⎕EXCEPTION
+System.ArgumentOutOfRangeException: Year, Month, and Day parameters describe an un-representable DateTime.
+   at System.DateTime..ctor(Int32 year, Int32 month, Int32 day)
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Constructor(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
+      ⎕SIGNAL 0
+      ⎕EXCEPTION
+(NULL)</code></pre>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕EXCEPTION EXCEPTION
@@ -15380,7 +15787,7 @@ mscorlib
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../ex/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕EX&lt;/code&gt;: Expunge Object">
+          <a href="../ex/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕EX&lt;/code&gt;: Expunge Objects">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -15390,7 +15797,7 @@ mscorlib
                 Previous
               </span>
               <div class="md-ellipsis">
-                <code>⎕EX</code>: Expunge Object
+                <code>⎕EX</code>: Expunge Objects
               </div>
             </div>
           </a>

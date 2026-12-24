@@ -9,7 +9,7 @@
       
       
       
-        <link rel="prev" href="../set-external-variable/">
+        <link rel="prev" href="../xt-monadic/">
       
       
         <link rel="next" href="../../system-commands/">
@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕XT: Query External Variable - Language Reference Guide</title>
+        <title>⎕XT: Associate External Variable - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#query-external-variable-rxt-y" class="md-skip">
+        <a href="#associate-external-variable-rx-xt-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕XT</code>: Query External Variable
+              <code>⎕XT</code>: Associate External Variable
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9358,7 +9390,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9386,7 +9418,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9470,7 +9502,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9498,7 +9530,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9526,7 +9558,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9554,7 +9586,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9582,7 +9614,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9610,7 +9642,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9638,7 +9670,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9666,7 +9698,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9694,7 +9726,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9750,7 +9782,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9827,62 +9915,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -9890,7 +9922,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -9946,7 +9978,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -9974,7 +10006,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10002,7 +10034,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10030,7 +10062,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10058,7 +10090,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10135,34 +10195,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10170,7 +10202,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10198,7 +10230,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10226,7 +10258,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10254,7 +10286,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11262,7 +11294,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13194,7 +13226,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13551,14 +13583,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13670,7 +13730,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -13999,14 +14059,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14036,6 +14096,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕XT</code>: Associate External Variable
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -14043,7 +14121,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -14052,6 +14130,93 @@
   
 
       </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#left-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Left Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Variables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#temporary-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Temporary Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#shared-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shared Access
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -15223,6 +15388,80 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#left-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Left Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#external-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Variables
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#temporary-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Temporary Files
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#shared-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shared Access
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -15304,19 +15543,61 @@
 
 
 
-<h1 id="query-external-variable-rxt-y"><span>Query External Variable</span> <code>R←⎕XT Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<p><code>Y</code> must be a simple character scalar or vector which is taken to be a variable name.  <code>R</code> is a simple character vector containing the file reference of the external array associated with the variable named by <code>Y</code>, or the null vector if there is no associated external array.</p>
-<h2 class="example">Example</h2>
-<pre class="highlight"><code class="language-apl">      ⎕XT'V'
-EXT\ARRAY
-
-      ⍴⎕XT'G'
-0
-</code></pre>
+<h1 id="associate-external-variable-rx-xt-y"><span>Associate External Variable</span> <code>{R}←X ⎕XT Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function makes a variable an <a href="#external-variables">external variable</a> by associating it with a file. <a href="../xt-monadic/">Monadic <code>⎕XT</code></a> returns the file that an external variable is associated with.</p>
 <div class="admonition info">
 <p class="admonition-title">Information</p>
-<p>Support for external variables has been deprecated. They are no longer supported by default, although setting the <a href="../../windows-installation-and-configuration-guide/configuration-parameters/dyalog-extvar-supported.md">DYALOG_EXTVAR_SUPPORTED</a> configuration parameter to <code>1</code> reinstates support (support is scheduled for removal in a future release). For information on how to identify uses of external variables in your existing codebase, see the <a href="../../release-notes/announcements/deprecated-functionality.md">Release Notes</a>.</p>
+<p>External variables have been deprecated, and are scheduled for removal in a future release. Dyalog Ltd recommends using <a href="../map/"><code>⎕MAP</code></a> or <a href="../../programming-reference-guide/introduction/component-files.md">component files</a> instead. Support for external variables is enabled by default. Setting the <a href="../../dyalog-configuration-guide/configuration-parameters/dyalog-extvar-supported.md"><code>DYALOG_EXTVAR_SUPPORTED</code></a> configuration parameter to <code>0</code> disables it, and <code>⎕XT</code> then signals <code>SYNTAX ERROR</code>. The <a href="../../release-notes/announcements/deprecated-functionality.md">Release Notes</a> describe how to find uses of external variables in existing code.</p>
 </div>
+<h2 class="example">Examples</h2>
+
+<p>A new external variable has no value until one is assigned:</p>
+<pre class="highlight"><code class="language-apl">      'array.dxv' ⎕XT 'V'
+      V
+VALUE ERROR
+      V
+      ∧</code></pre>
+<p>The value is stored in the file, not in the workspace:</p>
+<pre class="highlight"><code class="language-apl">      w←⎕WA
+      V←⍳100000
+      w-⎕WA
+32</code></pre>
+<p>An external variable is used, and assigned to in part, like any other variable:</p>
+<pre class="highlight"><code class="language-apl">      V←⍳5
+      +/V
+15
+      V[3]←⊂'ABC'
+      V,←⊂2 4⍴⍳8
+      ⍴V
+6
+      V[1 2 4 5 6]×←10
+      V
+10 20  ABC  40 50  10 20 30 40
+                   50 60 70 80</code></pre>
+<p>The file keeps the value, and can be associated with another variable:</p>
+<pre class="highlight"><code class="language-apl">      ⎕EX'V'
+      'array.dxv' ⎕XT 'F'
+      F
+10 20  ABC  40 50  10 20 30 40
+                   50 60 70 80</code></pre>
+<h2 id="left-argument">Left Argument</h2>
+<p><code>X</code> is a simple character scalar or vector, the name of the file. Under Microsoft Windows, a name without an extension gets the extension <code>.DXV</code>. If the file does not exist, it is created. Under Unix, <code>X</code> can also be <a href="#temporary-files">empty</a>. If another variable is associated with the file, <code>⎕XT</code> signals <code>FILE TIED</code>.</p>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> is a simple character scalar or vector, the name of the variable. The name of a function, operator, label, or namespace signals <code>DOMAIN ERROR</code>. If the variable already has a value, the value is discarded, and the variable gets the value in the file, or no value if the file holds none. If the variable is already an external variable, it is associated with the new file instead.</p>
+<h2 id="result">Result</h2>
+<p><code>R</code> is the name of the file, including any extension that <code>⎕XT</code> added, and is <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a>.</p>
+<h2 id="external-variables">External Variables</h2>
+<p>An external variable is a variable whose value is stored in a file instead of in the workspace. Assigning a value to it, or to part of it, updates the file, and using it reads its value from the file. Otherwise, it behaves like any other variable. An expression that uses an external variable needs only temporary workspace, usually for part of its value. An external variable cannot hold a namespace, a reference to one, or its <a href="../or/"><code>⎕OR</code></a>, and assigning one signals <code>DOMAIN ERROR</code>.</p>
+<p>The file keeps the value when the variable is expunged, when a function in which it is localised returns, or when the session ends, and the file can then be associated with another variable. <a href="../nerase/"><code>⎕NERASE</code></a> erases the file.</p>
+<h2 id="temporary-files">Temporary Files</h2>
+<p>Under Unix, an empty <code>X</code> associates the variable with a temporary file, which is erased when the variable stops being external:</p>
+<pre class="highlight"><code class="language-apl">      ''⎕XT'TEMP'
+      TEMP←⍳10
+      +/TEMP×TEMP
+385
+      ⎕EX'TEMP'</code></pre>
+<h2 id="shared-access">Shared Access</h2>
+<p>A new file is created with read and write access for its owner only. An existing file with these permissions is opened for exclusive use by its owner. If the permissions of the file let other users read and write it, it is opened for shared use, and several users or tasks can use the external variable at the same time. <a href="../fhold/"><code>⎕FHOLD</code></a> can co-ordinate them. Exclusive use is faster, because it lets the interpreter buffer the file instead of reading and writing it directly every time. Under Unix, the operating system changes the permissions of a file. Under Microsoft Windows, the function <code>XVAR</code> in the <code>util</code> workspace does.</p>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕XT XT
@@ -15353,7 +15634,7 @@ EXT\ARRAY
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../set-external-variable/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕XT&lt;/code&gt;: Set External Variable">
+          <a href="../xt-monadic/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕XT&lt;/code&gt;: Query External Variable">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -15363,7 +15644,7 @@ EXT\ARRAY
                 Previous
               </span>
               <div class="md-ellipsis">
-                <code>⎕XT</code>: Set External Variable
+                <code>⎕XT</code>: Query External Variable
               </div>
             </div>
           </a>

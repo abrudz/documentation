@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕FCHK: File Check and Repair - Language Reference Guide</title>
+        <title>⎕FCHK: Check/Repair Component File - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#file-check-and-repair-rx-fchk-y" class="md-skip">
+        <a href="#checkrepair-component-file-rxfchk-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕FCHK</code>: File Check and Repair
+              <code>⎕FCHK</code>: Check/Repair Component File
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9358,7 +9390,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9386,7 +9418,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9470,7 +9502,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9498,7 +9530,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9535,7 +9567,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9553,7 +9585,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9581,6 +9613,39 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#left-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Left Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#variant-options" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -9593,10 +9658,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#variant-option-task" class="md-nav__link">
+  <a href="#variant-option-repair" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Variant Option: Task
+        Variant Option: Repair
       
     </span>
   </a>
@@ -9604,10 +9669,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#variant-option-repair" class="md-nav__link">
+  <a href="#variant-option-task" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Variant Option: Repair
+        Variant Option: Task
       
     </span>
   </a>
@@ -9631,10 +9696,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#specifying-options-using-a-left-argument" class="md-nav__link">
+  <a href="#unrecovered-components" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Specifying Options Using a Left Argument
+        Unrecovered Components
       
     </span>
   </a>
@@ -9664,7 +9729,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9692,7 +9757,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9720,7 +9785,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9748,7 +9813,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9776,7 +9841,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9804,7 +9869,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9860,7 +9925,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9937,62 +10058,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -10000,7 +10065,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -10056,7 +10121,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -10084,7 +10149,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10112,7 +10177,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10140,7 +10205,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10168,7 +10233,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10245,34 +10338,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10280,7 +10345,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10308,7 +10373,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10336,7 +10401,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10364,7 +10429,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11372,7 +11437,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13304,7 +13369,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13661,14 +13726,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13780,7 +13873,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14109,14 +14202,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14137,14 +14230,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15330,6 +15423,39 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#left-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Left Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#variant-options" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -15342,10 +15468,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#variant-option-task" class="md-nav__link">
+  <a href="#variant-option-repair" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Variant Option: Task
+        Variant Option: Repair
       
     </span>
   </a>
@@ -15353,10 +15479,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#variant-option-repair" class="md-nav__link">
+  <a href="#variant-option-task" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Variant Option: Repair
+        Variant Option: Task
       
     </span>
   </a>
@@ -15380,10 +15506,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#specifying-options-using-a-left-argument" class="md-nav__link">
+  <a href="#unrecovered-components" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Specifying Options Using a Left Argument
+        Unrecovered Components
       
     </span>
   </a>
@@ -15473,123 +15599,125 @@
 
 
 
-<h1 id="file-check-and-repair-rx-fchk-y"><span>File Check and Repair</span> <code>R←{X} ⎕FCHK Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<p><code>⎕FCHK</code> validates and repairs component files, and validates files associated with external variables, following an abnormal termination of the APL process or operating system.</p>
-<p><code>Y</code> must be a simple character scalar or vector which specifies the name of the file to be exclusively checked or repaired. For component files, the file must be named in accordance with the operating system's conventions, and can be a relative or absolute pathname. The file must exist and must not be tied. If no file extension is supplied, the set of extensions specified by the <a href="../../windows-installation-and-configuration-guide/configuration-parameters/cfext.md">CFEXT</a> configuration parameter are tried one after another until the file is found or the set of extensions is exhausted.</p>
-<p>For files associated with external variables, any filename extension must be specified, even if <code>⎕XT</code> would not require it. The file must exist and must not currently be associated with an external variable.</p>
-<p>Options for <code>⎕FCHK</code> are specified using the <em>variant</em> operator <code>⍠</code> or by the optional left argument <code>X</code>. The former is recommended but the older mechanism using the left argument is still supported.</p>
-<p>In either case, the default behaviour is as follows:</p>
-<ol>
-<li>If the file appears to have been cleanly untied previously, return <code>⍬</code>, that is, report that the file is good.</li>
-<li>Otherwise, validate the file and return the appropriate result. If the file is corrupt, no attempt is made to repair it.</li>
-</ol>
-<p>The result <code>R</code> is a vector of the numbers of missing or damaged components. <code>R</code> can include non-positive numbers of "pseudo components" that indicate damage to parts of the file other than in specific components:</p>
+<h1 id="checkrepair-component-file-rxfchk-y"><span>Check/Repair Component File</span> <code>R←{X}⎕FCHK Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function checks a component file for damage, and can repair it, for example after an abnormal shutdown of the APL process or the operating system. <code>⎕FCHK</code> is not subject to access control.</p>
+<h2 class="example">Example</h2>
+
+<p>An empty result means that the file is not damaged:</p>
+<pre class="highlight"><code class="language-apl">      'sales' ⎕FCREATE 1
+      'January' ⎕FAPPEND 1
+      ⎕FUNTIE 1
+      ⍴⎕FCHK 'sales'
+0</code></pre>
+<h2 id="left-argument">Left Argument</h2>
+<p><code>X</code> is optional, and specifies <a href="#variant-options">variant options</a> as a character vector or a vector of character vectors. The <a href="../../primitive-operators/variant/"><code>⍠</code></a> operator is the recommended way to set these options; <code>X</code> is retained for backwards compatibility.</p>
+<p>Each item of <code>X</code> sets a variant option. <code>'repair'</code> sets <a href="#variant-option-repair"><code>Repair</code></a> to <code>1</code>, <code>'force'</code> sets <a href="#variant-option-force"><code>Force</code></a> to <code>1</code>, and <code>'rebuild'</code> sets <a href="#variant-option-task"><code>Task</code></a> to <code>'Rebuild'</code>. The items are case-insensitive.</p>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> is the name of the file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the extensions in the <a href="../../dyalog-configuration-guide/configuration-parameters/cfext.md">CFEXT</a> configuration parameter are tried in turn until the file is found.</p>
+<p>The user needs write access to the file under the operating system, even to check it. If the file is tied, by this task or by another, <code>FILE TIED</code> is signalled.</p>
+<p><code>Y</code> can also name the file of an <a href="../xt/">external variable</a>. If the file is associated with an external variable, <code>FILE TIED</code> is signalled.</p>
+<div class="admonition info">
+<p class="admonition-title">Information</p>
+<p>External variables have been deprecated, and are scheduled for removal in a future release. Dyalog Ltd recommends using <a href="../map/"><code>⎕MAP</code></a> or <a href="../../programming-reference-guide/introduction/component-files.md">component files</a> instead. Support for external variables is enabled by default. Setting the <a href="../../dyalog-configuration-guide/configuration-parameters/dyalog-extvar-supported.md"><code>DYALOG_EXTVAR_SUPPORTED</code></a> configuration parameter to <code>0</code> disables it, and <code>⎕XT</code> then signals <code>SYNTAX ERROR</code>. The <a href="../../release-notes/announcements/deprecated-functionality.md">Release Notes</a> describe how to find uses of external variables in existing code.</p>
+</div>
+<h2 id="result">Result</h2>
+<p><code>R</code> is an integer vector of the numbers of the damaged components. After a <a href="#variant-option-repair">repair</a>, <code>R</code> is the numbers of <a href="#unrecovered-components">the components that the repair could not recover</a>. If there are none, <code>R</code> is empty.</p>
+<p><code>R</code> can also include these numbers for damage to other parts of the file:</p>
 <table>
+<thead>
+<tr>
+<th>Number</th>
+<th>Part of the file</th>
+</tr>
+</thead>
 <tbody>
 <tr>
 <td><code>0</code></td>
-<td>ACCESS MATRIX.</td>
+<td>Access matrix</td>
 </tr>
 <tr>
 <td><code>¯1</code></td>
-<td>Free-block tree.</td>
+<td>Free-block tree</td>
 </tr>
 <tr>
 <td><code>¯2</code></td>
-<td>Component index tree.</td>
+<td>Component index tree</td>
 </tr>
 </tbody>
 </table>
-<p>Other negative numbers represent damage to the file metadata; this set might be extended in the future.</p>
+<p>Other negative numbers are for damage to other information in the file.</p>
 <h2 id="variant-options">Variant Options</h2>
-<p><code>⎕FCHK</code> supports three variant options, <code>Task</code>, <code>Repair</code>, and <code>Force</code>, specified using the <em>variant</em> operator <a href="../../primitive-operators/variant/"><code>⍠</code></a>, summarised in <a href="#variantoptionsforfchk">Table 1</a>, and described in detail beneath it. The principal option is <code>Repair</code>.</p>
+<p><code>⎕FCHK</code> supports three variant options, <code>Repair</code>, <code>Task</code>, and <code>Force</code>, specified using the <em>variant</em> operator <a href="../../primitive-operators/variant/"><code>⍠</code></a>, summarised in <a href="#variantoptionsforfchk">Table 1</a>, and described in detail beneath it. The principal option is <code>Repair</code>.</p>
 <table id="variantoptionsforfchk">
 <caption style="caption-side:top">Table 1: Variant options for <code>⎕FCHK</code> </caption><thead>
 <tr>
 <th>Variant Option</th>
-<th>Valid Values</th>
-<th>Default</th>
+<th align="center">Value</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="#variant-option-task"><code>Task</code></a></td>
-<td><code>'Scan'</code> or <code>'Rebuild'</code></td>
-<td><code>'Scan'</code></td>
-<td>Whether to check (and optionally repair) the file, or unconditionally rebuild it.</td>
+<td rowspan="2" valign="middle"><a href="#variant-option-repair"><code>Repair</code></a><br><small>principal</small></td>
+<td align="center"><code>0</code><br><small>(default)</small></td>
+<td>A damaged file is not repaired</td>
 </tr>
 <tr>
-<td><a href="#variant-option-repair"><code>Repair</code></a><br><small>principal</small></td>
-<td><code>0</code> or <code>1</code></td>
-<td><code>0</code></td>
-<td>Whether a damaged file is repaired.</td>
+<td align="center"><code>1</code></td>
+<td>A damaged file is repaired</td>
 </tr>
 <tr>
-<td><a href="#variant-option-force"><code>Force</code></a></td>
-<td><code>0</code> or <code>1</code></td>
-<td><code>0</code></td>
-<td>Whether to validate a file that appears to have been properly closed.</td>
-</tr>
-</tbody>
-</table>
-<p>The <code>'Rebuild'</code> task causes the <em>file indices</em> to be discarded and rebuilt. <code>Repair</code> only takes place on files which have been checked and found to be damaged. It involves a rebuild, but that only takes place if it is needed. <code>Repair</code> and <code>Force</code> only apply if <code>Task</code> is <code>'Scan'</code>.</p>
-<h3 id="variant-option-task">Variant Option: <code>Task</code></h3>
-<table>
-<tbody>
-<tr>
-<td><code>'Scan'</code> <small>(default)</small></td>
-<td>causes the file to be checked and optionally repaired (see <a href="#variant-option-repair"><code>Repair</code></a> below)</td>
+<td rowspan="2" valign="middle"><a href="#variant-option-task"><code>Task</code></a></td>
+<td align="center"><code>'Scan'</code><br><small>(default)</small></td>
+<td>The file is checked, and repaired if <code>Repair</code> is <code>1</code></td>
 </tr>
 <tr>
-<td><code>'Rebuild'</code></td>
-<td>causes the file to be unconditionally rebuilt</td>
+<td align="center"><code>'Rebuild'</code></td>
+<td>The indexes of the file are rebuilt</td>
+</tr>
+<tr>
+<td rowspan="2" valign="middle"><a href="#variant-option-force"><code>Force</code></a></td>
+<td align="center"><code>0</code><br><small>(default)</small></td>
+<td>A file with journaling level <code>3</code> that appears to have been untied properly is not checked</td>
+</tr>
+<tr>
+<td align="center"><code>1</code></td>
+<td>The file is checked, whatever its journaling level</td>
 </tr>
 </tbody>
 </table>
 <h3 id="variant-option-repair">Variant Option: <code>Repair</code></h3>
-<table>
-<tbody>
-<tr>
-<td><code>0</code> <small>(default)</small></td>
-<td>do not repair</td>
-</tr>
-<tr>
-<td><code>1</code></td>
-<td>causes the file to be repaired if damage is found</td>
-</tr>
-</tbody>
-</table>
-<h3 id="variant-option-force">Variant Option: <code>Force</code></h3>
-<table>
-<tbody>
-<tr>
-<td><code>0</code> <small>(default)</small></td>
-<td>do not validate the file if it appears to have been properly closed</td>
-</tr>
-<tr>
-<td><code>1</code></td>
-<td>validate the file, even if it appears to have been properly closed</td>
-</tr>
-</tbody>
-</table>
-<h2 class="example">Examples</h2>
-
-<p>To check a file and attempt to fix it if damage is found:
-</p><pre class="highlight"><code class="language-apl">      (⎕FCHK ⍠ 1)'suspect.dcf'</code></pre>
-<p>To forcibly check a file and attempt to fix it if damage is found:
-</p><pre class="highlight"><code class="language-apl">      (⎕FCHK ⍠ ('Repair' 1)('Force'1))'suspect.dcf'</code></pre>
-<h2 id="specifying-options-using-a-left-argument">Specifying Options Using a Left Argument</h2>
-<p>Using the optional left-argument, <code>X</code> must be a vector of zero or more character vectors from among <code>'force'</code>, <code>'repair'</code>, and <code>'rebuild'</code>, which determines the detailed operation of the function. These options are case-insensitive.</p>
+<p>The <code>Repair</code> variant option (a Boolean) specifies whether a damaged file is repaired. The default is <code>0</code>.</p>
+<p>A repair recovers only components that have checksums. If the <a href="../fprops/#checksums"><code>C</code> property</a> of the file is <code>0</code>, <code>DOMAIN ERROR</code> is signalled. After a failure of the operating system, whether the repair recovers every component depends on the <a href="../fprops/#journaling">journaling level</a> of the file.</p>
+<h3 id="variant-option-task">Variant Option: <code>Task</code></h3>
+<p>The <code>Task</code> variant option specifies what <code>⎕FCHK</code> does:</p>
 <ul>
-<li>If <code>X</code> contains <code>'force'</code>, <code>⎕FCHK</code> will validate the file, even if it appears to have been cleanly untied.</li>
-<li>If <code>X</code> contains <code>'repair'</code>, <code>⎕FCHK</code> will repair the file, following validation, if it appears to be damaged. This option can be used in conjunction with <code>'force'</code>.</li>
-<li>If <code>X</code> contains <code>'rebuild'</code>, <code>⎕FCHK</code> will repair the file unconditionally.</li>
+<li><code>'Scan'</code> – checks the file, and repairs it if the <a href="#variant-option-repair"><code>Repair</code></a> variant option is <code>1</code>.</li>
+<li><code>'Rebuild'</code> – rebuilds the indexes of the file, whether it is damaged or not, and recovers all the components that it can.</li>
 </ul>
-<p>Following a <em>check</em> of the file, a non-null result indicates that the file is damaged.</p>
-<p>Following a <em>repair</em> of the file, the result indicates those components that could not be recovered. Un-recovered components will give a <code>FILE COMPONENT DAMAGED</code> error if read but can be replaced without error.</p>
-<p>Repair can recover only check-summed components from the file, that is, only those components that were written with the checksum option enabled (see <a href="../fprops/">File Properties</a>).</p>
-<p>Following an operating system crash, repair might result in one or more individual components being rolled back to a previous version or not recovered at all, unless Journaling levels 2 or 3 were also set when these components were written.</p>
+<p>The default is <code>'Scan'</code>. The <code>Repair</code> and <a href="#variant-option-force"><code>Force</code></a> variant options apply only if <code>Task</code> is <code>'Scan'</code>. If the <a href="../fprops/#checksums"><code>C</code> property</a> of the file is <code>0</code>, a rebuild signals <code>DOMAIN ERROR</code>, as a repair does.</p>
+<h3 id="variant-option-force">Variant Option: <code>Force</code></h3>
+<p>The <code>Force</code> variant option (a Boolean) specifies whether to check a file that appears to have been untied properly. The default is <code>0</code>.</p>
+<p>If the <a href="../fprops/#journaling">journaling level</a> of the file is <code>3</code>, and the file appears to have been untied properly, <code>⎕FCHK</code> checks or repairs it only if <code>Force</code> is <code>1</code>, and otherwise returns an empty result. <code>⎕FCHK</code> always checks files with other journaling levels.</p>
+<h2 id="unrecovered-components">Unrecovered Components</h2>
+<p>A repair replaces each component that it cannot recover with a special component, which keeps the component number. Reading the special component signals <code>FILE COMPONENT DAMAGED</code>, with the message <code>FCHK was previously unable to recover this component</code> in <a href="../dmx/"><code>⎕DMX</code></a>. A damaged component that has not been repaired signals the same error, with a message that names the file and says <code>Component checksum mismatch</code>.</p>
+<p>The time that <a href="../frdci/"><code>⎕FRDCI</code></a> reports for a special component is less than <code>60</code>, that is, within the first second of 1970-01-01. This time marks it as a special component. The user number is that of the user who repaired the file.</p>
+<p>Later checks report the special component as damaged until it is replaced with <a href="../freplace/"><code>⎕FREPLACE</code></a> or dropped with <a href="../fdrop/"><code>⎕FDROP</code></a>.</p>
+<h3 class="example">Example</h3>
+
+<p>If component 2 of the file <code>sales</code> is damaged and cannot be recovered:</p>
+<pre class="highlight"><code class="language-apl">      (⎕FCHK⍠1)'sales'
+2
+      'sales' ⎕FTIE 1
+      ⎕FREAD 1 2
+FILE COMPONENT DAMAGED: FCHK was previously unable to recover this component
+      ⎕FREAD 1 2
+      ∧
+      60&gt;3⊃⎕FRDCI 1 2
+1
+      'February' ⎕FREPLACE 1 2
+      ⎕FREAD 1 2
+February</code></pre>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕FCHK FCHK
@@ -15626,7 +15754,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../favail/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FAVAIL&lt;/code&gt;: File System Available">
+          <a href="../favail/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FAVAIL&lt;/code&gt;: Component File System Availability">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -15636,20 +15764,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                <code>⎕FAVAIL</code>: File System Available
+                <code>⎕FAVAIL</code>: Component File System Availability
               </div>
             </div>
           </a>
         
         
           
-          <a href="../fcopy/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FCOPY&lt;/code&gt;: File Copy">
+          <a href="../fcopy/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FCOPY&lt;/code&gt;: Copy Component File">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                <code>⎕FCOPY</code>: File Copy
+                <code>⎕FCOPY</code>: Copy Component File
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕FTIE: Exclusive File Tie - Language Reference Guide</title>
+        <title>⎕FTIE: Exclusive-Tie Component File - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#exclusive-file-tie-rx-ftie-y" class="md-skip">
+        <a href="#exclusive-tie-component-file-rx-ftie-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕FTIE</code>: Exclusive File Tie
+              <code>⎕FTIE</code>: Exclusive-Tie Component File
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9358,7 +9390,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9386,7 +9418,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9470,7 +9502,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9498,7 +9530,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9526,7 +9558,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9554,7 +9586,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9582,7 +9614,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9610,7 +9642,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9638,7 +9670,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9666,7 +9698,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9694,7 +9726,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9750,7 +9782,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9827,62 +9915,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -9890,7 +9922,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -9946,7 +9978,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -9974,7 +10006,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10002,7 +10034,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10030,7 +10062,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10058,7 +10090,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10135,34 +10195,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10170,7 +10202,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10198,7 +10230,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10235,7 +10267,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10253,7 +10285,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10281,10 +10313,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#access-code-2" class="md-nav__link">
+  <a href="#left-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Access Code 2
+        Left Argument
       
     </span>
   </a>
@@ -10292,10 +10324,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#automatic-tie-number-allocation" class="md-nav__link">
+  <a href="#right-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Automatic Tie Number Allocation
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
       
     </span>
   </a>
@@ -10353,7 +10396,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11361,7 +11404,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13293,7 +13336,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13650,14 +13693,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13769,7 +13840,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14098,14 +14169,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14126,14 +14197,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15319,10 +15390,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#access-code-2" class="md-nav__link">
+  <a href="#left-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Access Code 2
+        Left Argument
       
     </span>
   </a>
@@ -15330,10 +15401,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#automatic-tie-number-allocation" class="md-nav__link">
+  <a href="#right-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Automatic Tie Number Allocation
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
       
     </span>
   </a>
@@ -15451,47 +15533,71 @@
 
 
 
-<h1 id="exclusive-file-tie-rx-ftie-y"><span>Exclusive File Tie</span> <code>{R}←X ⎕FTIE Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<h2 id="access-code-2">Access Code 2</h2>
-<p><code>Y</code> must be 0 or a simple 1 or 2 element integer vector containing an available file tie number to be associated with the file for further file operations, and an optional passnumber.  If the passnumber is omitted it is assumed to be zero.  The tie number must not already be associated with a share tied or exclusively tied file.</p>
-<p><code>X</code> must be a simple character scalar or vector which specifies the name of the file to be exclusively tied.  The file must be named in accordance with the operating system's conventions, and can be a relative or absolute pathname. If no file extension is supplied, the set of extensions specified by the <a href="../../windows-installation-and-configuration-guide/configuration-parameters/cfext.md">CFEXT</a> configuration parameter are tried one after another until the file is found or the set of extensions is exhausted.</p>
-<p>The file must exist and  the user must have write access to it.  It cannot already be tied by another user.</p>
-<div class="admonition info">
-<p class="admonition-title">Information</p>
-<p>Small-span (32-bit) component files are currently read-only; this support is scheduled for removal in a future release, after which it will not be possible to tie small-span component files. Dyalog Ltd recommends using <code>⎕FCOPY</code> to convert any such files to large-span (64-bit). For information on how to identify calls to small-span component files in your existing codebase, see the <a href="../../release-notes/announcements/deprecated-functionality.md">Release Notes</a>.</p>
-</div>
-<h2 id="automatic-tie-number-allocation">Automatic Tie Number Allocation</h2>
-<p>A tie number of 0 as argument to a create, share tie or exclusive tie operation, allocates the first (closest to zero) available tie number, and returns it as an explicit result. This allows you to simplify code. For example:</p>
-<p>from:
-</p><pre class="highlight"><code class="language-apl">      tie←1+⌈/0,⎕FNUMS ⍝ With next available number,
-      file ⎕FTIE tie   ⍝ ... tie file.</code></pre>
-<p>to:
-</p><pre class="highlight"><code class="language-apl">      tie←file ⎕FTIE 0 ⍝ Tie with first available number.</code></pre>
-<p>The <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> result of <code>⎕FTIE</code> is the tie number of the file.</p>
-<h2 class="example">Examples</h2>
-<pre class="highlight"><code class="language-apl">      'SALES' ⎕FTIE 1
- 
-      '../budget/COSTS' ⎕FTIE  2
- 
-      '../budget/expenses' ⎕FTIE 0
-3</code></pre>
+<h1 id="exclusive-tie-component-file-rx-ftie-y"><span>Exclusive-Tie Component File</span> <code>{R}←X ⎕FTIE Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function ties a component file for exclusive use, which stops other tasks from tying it until it is untied. <code>⎕FTIE</code> requires <a href="../../programming-reference-guide/component-files/component-files.md#permission-code">access code</a> 2.</p>
+<h2 class="example">Example</h2>
+
+<pre class="highlight"><code class="language-apl">      'sales' ⎕FCREATE 1
+      'January' ⎕FAPPEND 1
+      ⎕FUNTIE 1
+      'sales' ⎕FTIE 1
+      ⎕FREAD 1 1
+January</code></pre>
+<h2 id="left-argument">Left Argument</h2>
+<p><code>X</code> is the name of an existing file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the extensions in the <a href="../../dyalog-configuration-guide/configuration-parameters/cfext.md">CFEXT</a> configuration parameter are tried in turn until the file is found.</p>
+<p>The user needs write access to the file under the operating system, even if the <a href="#variant-option-mode"><code>Mode</code></a> variant option is <code>'R'</code>. If the file is already tied, by this task or by another, <code>FILE TIED</code> is signalled.</p>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> is a simple integer scalar or vector:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>⊃Y</code></td>
+<td>The <a href="../../programming-reference-guide/component-files/component-files.md#tie-numbers">tie number</a>, from <code>1</code> to <code>2147483647</code>, or <code>0</code></td>
+</tr>
+<tr>
+<td><code>2⊃Y</code> (optional)</td>
+<td>The <a href="../../programming-reference-guide/component-files/component-files.md#file-access-control">passnumber</a>; the default is <code>0</code></td>
+</tr>
+</tbody>
+</table>
+<p>If <code>⊃Y</code> is <code>0</code>, the system allocates the available tie number closest to zero. Otherwise, <code>⊃Y</code> must not be the tie number of a tied file, or <code>FILE TIE ERROR</code> is signalled.</p>
+<p>The row of the file's access matrix that matches the user number and the passnumber controls the access that the tie gives, and every later operation on the tie must give the same passnumber.</p>
+<h2 id="result">Result</h2>
+<p><code>R</code> is the tie number of the file, and is <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> unless <code>⊃Y</code> is <code>0</code>.</p>
+<h3 class="example">Example</h3>
+
+<pre class="highlight"><code class="language-apl">      ⎕FUNTIE 1
+      'sales' ⎕FTIE 0
+1</code></pre>
 <h2 id="variant-options">Variant Options</h2>
-<p><code>⎕FTIE</code> supports a single variant option, <code>Mode</code>, specified using the <em>variant</em> operator <a href="../../primitive-operators/variant/"><code>⍠</code></a>.</p>
+<p><code>⎕FTIE</code> supports one variant option, <code>Mode</code>, specified using the <em>variant</em> operator <a href="../../primitive-operators/variant/"><code>⍠</code></a>, and this is also the principal option.</p>
 <h3 id="variant-option-mode">Variant Option: <code>Mode</code></h3>
-<p>Writing to a component file is not always permitted. For example, restrictions on writing to a component file might be imposed by operating system permissions, the host filesystem, or individual component file property settings.</p>
-<p>The <code>Mode</code> variant option specifies whether the file that is being tied will only be read or must be writeable. Possible values are:</p>
+<p>The <code>Mode</code> variant option specifies whether the file is tied for reading only or must be tied for writing. Writing to a component file is not always permitted, for example because of the permissions of the operating system, the host file system, or the <a href="../fprops/">properties</a> of the file. The values are:</p>
 <ul>
-<li><code>P</code> (tied as <strong>p</strong>ermitted) – the file will be tied for write access if possible, otherwise for read access only. If the file permissions do not allow the file to be written to, any subsequent attempt to write to it will fail. This is the default.</li>
-<li><code>R</code> (<strong>r</strong>ead mode) – the file will be tied for read access only; any subsequent attempt to write to it will fail.</li>
-<li><code>W</code> (<strong>w</strong>rite mode) – if the file permissions do not allow the file to be written to, the attempt to tie it will fail.</li>
+<li><code>'P'</code> – the file is tied for writing if that is permitted, and otherwise for reading only.</li>
+<li><code>'R'</code> – the file is tied for reading only.</li>
+<li><code>'W'</code> – the file is tied for writing. If that is not permitted, <code>FILE ACCESS ERROR</code> is signalled.</li>
 </ul>
-<p>The <code>Mode</code> variant option is independent of any <a href="../../programming-reference-guide/component-files/component-files.md#file-access-control">file access controls managed using an access matrix</a>.</p>
+<p>The default is <code>'P'</code>. An attempt to write to a file that is tied for reading only signals <code>FILE ACCESS ERROR</code>.</p>
+<p>The <code>Mode</code> variant option is independent of the <a href="../../programming-reference-guide/component-files/component-files.md#file-access-control">access matrix</a>.</p>
 <h4 class="example">Example</h4>
 
-<pre class="highlight"><code class="language-apl">      'cf' (⎕FTIE⍠'Mode' 'W') 1
-FILE ACCESS ERROR: cf.dcf: File is not writable
-      'cf'(⎕FTIE⍠'Mode' 'W')1
+<pre class="highlight"><code class="language-apl">      ⎕FUNTIE 1
+      'sales' (⎕FTIE⍠'Mode' 'R') 1
+      'February' ⎕FAPPEND 1
+FILE ACCESS ERROR: sales.dcf: File opened read-only
+      'February'⎕FAPPEND 1
                 ∧</code></pre>
+<div class="admonition info">
+<p class="admonition-title">Information</p>
+<p>Small-span (32-bit) component files are read-only, and support for them is scheduled for removal in a future release, after which it will not be possible to tie them. Dyalog Ltd recommends using <a href="../fcopy/"><code>⎕FCOPY</code></a> to convert such files to large-span (64-bit). <a href="../../release-notes/announcements/deprecated-functionality.md#deprecated-functionality-scheduled-for-removal">Deprecated Functionality</a> in the Release Notes explains how to identify code that uses small-span component files.</p>
+</div>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕FTIE FTIE
@@ -15528,7 +15634,7 @@ FILE ACCESS ERROR: cf.dcf: File is not writable
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../fstie/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FSTIE&lt;/code&gt;: File Share Tie">
+          <a href="../fstie/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FSTIE&lt;/code&gt;: Share-Tie Component File">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -15538,20 +15644,20 @@ FILE ACCESS ERROR: cf.dcf: File is not writable
                 Previous
               </span>
               <div class="md-ellipsis">
-                <code>⎕FSTIE</code>: File Share Tie
+                <code>⎕FSTIE</code>: Share-Tie Component File
               </div>
             </div>
           </a>
         
         
           
-          <a href="../funtie/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FUNTIE&lt;/code&gt;: File Untie">
+          <a href="../funtie/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FUNTIE&lt;/code&gt;: Untie Component Files">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                <code>⎕FUNTIE</code>: File Untie
+                <code>⎕FUNTIE</code>: Untie Component Files
               </div>
             </div>
             <div class="md-footer__button md-icon">

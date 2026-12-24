@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕DQ: Dequeue Events - Language Reference Guide</title>
+        <title>⎕DQ: Dequeue and Process Events - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#dequeue-events-rdq-y" class="md-skip">
+        <a href="#dequeue-and-process-events-rdq-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕DQ</code>: Dequeue Events
+              <code>⎕DQ</code>: Dequeue and Process Events
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9171,7 +9203,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9189,7 +9221,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9217,10 +9249,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#action-0-the-default" class="md-nav__link">
+  <a href="#right-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = 0 (the default)
+        Right Argument
       
     </span>
   </a>
@@ -9228,54 +9260,93 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#action-1" class="md-nav__link">
+  <a href="#actions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = ¯1
+        Actions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Actions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#standard-processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standard Processing
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-1_1" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#disabled-event" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = 1
+        Disabled Event
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-fn" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#termination" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = fn
+        Termination
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-expr" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#callback-function" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = ⍎expr
+        Callback Function
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-fn_1" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#expression" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = fn&amp;
+        Expression
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#callback-function-in-a-new-thread" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Callback Function in a New Thread
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
       
     </span>
   </a>
@@ -9417,7 +9488,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9473,7 +9544,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9501,7 +9572,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9585,7 +9656,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9613,7 +9684,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9641,7 +9712,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9669,7 +9740,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9697,7 +9768,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9725,7 +9796,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9753,7 +9824,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9781,7 +9852,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9809,7 +9880,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9865,7 +9936,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9942,62 +10069,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -10005,7 +10076,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -10061,7 +10132,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -10089,7 +10160,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10117,7 +10188,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10145,7 +10216,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10173,7 +10244,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10250,34 +10349,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10285,7 +10356,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10313,7 +10384,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10341,7 +10412,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10369,7 +10440,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11377,7 +11448,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13309,7 +13380,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13666,14 +13737,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13785,7 +13884,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14114,14 +14213,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14142,14 +14241,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15335,10 +15434,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#action-0-the-default" class="md-nav__link">
+  <a href="#right-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = 0 (the default)
+        Right Argument
       
     </span>
   </a>
@@ -15346,54 +15445,93 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#action-1" class="md-nav__link">
+  <a href="#actions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = ¯1
+        Actions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Actions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#standard-processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standard Processing
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-1_1" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#disabled-event" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = 1
+        Disabled Event
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-fn" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#termination" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = fn
+        Termination
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-expr" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#callback-function" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = ⍎expr
+        Callback Function
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#action-fn_1" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#expression" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Action = fn&amp;
+        Expression
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#callback-function-in-a-new-thread" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Callback Function in a New Thread
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
       
     </span>
   </a>
@@ -15483,42 +15621,139 @@
 
 
 
-<h1 id="dequeue-events-rdq-y"><span>Dequeue Events</span> <code>{R}←⎕DQ Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<p><strong>Windows only.</strong></p>
-<p><code>⎕DQ</code> awaits and processes events.  <code>Y</code> specifies the GUI objects(s) for which events are to be processed.  Objects are identified by their names, as character scalars/vectors, or by namespace references. These may be objects of type Root, Form, Locator, FileBox, MsgBox, PropertySheet, TCPSocket, Timer, Clipboard and pop-up Menu. Sub-objects (children) of those named in <code>Y</code> are also included.  However, any objects which exist, but are not named in <code>Y</code>, are effectively disabled (do not respond to the user).</p>
-<p>If <code>Y</code> is <code>#</code>, <code>'#'</code>, or <code>'.'</code>, all objects currently owned and subsequently created by the current thread are included in the <code>⎕DQ</code>. Because the Root object is owned by thread 0, events on Root are reported only to thread 0.</p>
-<p>If <code>Y</code> is empty it specifies the object associated with the current namespace and is only valid if the current space is one of the objects listed above.</p>
-<p>Otherwise, <code>Y</code> contains the name(s) of or reference(s) to the objects for which events are to be processed.  Effectively, this is the list of objects with which the user may interact.  A <code>DOMAIN ERROR</code> is reported if an element of <code>Y</code> refers to anything other than an existing "top-level" object.</p>
-<p>Associated with every object is a set of events.  For every event there is defined an "action" which specifies how that event is to be processed by <code>⎕DQ</code>.  The "action" may be a number with the value <code>0</code>, <code>1</code> or <code>¯1</code>,  a character vector containing the name of a "callback function", or a character vector containing the name of a callback function coupled with an arbitrary array.  Actions can be defined in a number of ways, but the following examples will illustrate the different cases.
-</p><pre class="highlight"><code class="language-apl">      OBJ ⎕WS 'Event' 'Select' 0
- 
-      OBJ ⎕WS 'Event' 'Select' 1
- 
-      OBJ ⎕WS 'Event' 'Select' 'FOO'
- 
-      OBJ ⎕WS 'Event' 'Select' 'FOO' 10
- 
-      OBJ ⎕WS 'Event' 'Select' 'FOO&amp;'</code></pre>
-<p>These are treated as follows:</p>
-<h2 id="action-0-the-default">Action = 0 (the default)</h2>
-<p><code>⎕DQ</code> performs "standard" processing appropriate to the object and type of event.  For example, the standard processing for a KeyPress event in an Edit object is to action the key press, that is, to echo the character on the screen.</p>
-<h2 id="action-1">Action = <code>¯</code>1</h2>
-<p>This disables the event.  The "standard" processing appropriate to the object and type of event is <strong>not</strong> performed, or in some cases is reversed.  For example, if the "action code" for a KeyPress event (22) is set to <code>¯1</code>,  <code>⎕DQ</code> simply ignores all keystrokes for the object in question.</p>
-<h2 id="action-1_1">Action = 1</h2>
-<p><code>⎕DQ</code> terminates and returns information pertaining to the event (the <strong>event message</strong>) in <code>R</code> as a nested vector whose first two elements are the name of the object (that generated the event) and the event code.  <code>R</code> may contain additional elements depending upon the type of event that occurred.</p>
-<h2 id="action-fn" larg="larg">Action = fn</h2>
-<p><code>fn</code> is a character vector containing the name of a <em>callback</em> function.  This function is automatically invoked by <code>⎕DQ</code> whenever the event occurs, and <strong>prior</strong> to the standard processing for the event.  The callback is supplied the <strong>event message</strong> (see above) as its right argument, and, if specified, the array <code>larg</code> as its left argument.  If the callback function fails to return a result, or returns the scalar value 1,  <code>⎕DQ</code> then performs the standard processing appropriate to the object and type of event.  If the callback function returns a scalar 0, the standard processing is not performed or in some cases is reversed.</p>
-<p>If the callback function returns its event message with some of the parameters changed, these changes are incorporated into the standard processing.  An example would be the processing of a keystroke message where the callback function substitutes upper case for lower case characters. The exact nature of this processing is described in the reference section on each event type.</p>
-<h2 id="action-expr">Action = <code>⍎</code>expr</h2>
-<p>If <code>Action</code> is set to a character vector whose first element is the <em>execute</em> symbol (<code>⍎</code>) the remaining string will be executed automatically whenever the event occurs.  The default processing for the event is performed first and may not be changed or inhibited in any way.</p>
-<h2 id="action-fn_1" larg="larg">Action = fn&amp;</h2>
-<p><code>fn</code> is a character vector containing the name of a <em>callback</em> function.  The function is executed in a new thread. The default processing for the event is performed first and may not be changed or inhibited in any way.</p>
-<h1 id="the-result-of-dq">The Result of <code>⎕DQ</code></h1>
-<p><code>⎕DQ</code> terminates, returning the <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> result <code>R</code>, in one of four instances.</p>
-<p>Firstly, <code>⎕DQ</code> terminates when an event occurs whose "action code" is 1.  In this case, its result is a nested vector containing the <strong>event message</strong> associated with the event.  The structure of an event message varies according to the event type (see <em>Object Reference</em>).  However, an event message has at least two elements of which the first is a ref to the object or a character vector containing the name of the object, and the second is a character vector or numeric code which identifies the event type.</p>
-<p><code>⎕DQ</code> also terminates if all of the objects named in <code>Y</code> have been deleted.  In this case, the result is an empty character vector.  Objects are deleted either using <code>⎕EX</code>, or on exit from a defined function or operator if the names are localised in the header, or on closing a form using the system menu.</p>
-<p>Thirdly, <code>⎕DQ</code> terminates if the object named in its right argument is a special <em>modal</em> object, such as a <code>MsgBox</code>, <code>FileBox</code> or <code>Locator</code>, and the user has finished interacting with the object (for example, by pressing an "OK" button).  The return value of <code>⎕DQ</code> in this case depends on the action code of the event.</p>
-<p>Finally, <code>⎕DQ</code> terminates with a <code>VALUE ERROR</code> if it attempts to execute a callback function that is undefined.</p>
+<h1 id="dequeue-and-process-events-rdq-y"><span>Dequeue and Process Events</span> <code>{R}←⎕DQ Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function waits for events on the objects that <code>Y</code> names, and processes them until one of the conditions under <a href="#result">Result</a> ends it.</p>
+<p>Most objects exist on the Microsoft Windows operating system only. The exceptions are <a href="../../object-reference/objects/timer.md"><code>Timer</code></a> and <a href="../../object-reference/objects/tcpsocket.md"><code>TCPSocket</code></a> objects, which exist on all platforms, and <a href="../../object-reference/objects/htmlrenderer.md"><code>HTMLRenderer</code></a> objects, which exist on any platform on which a GUI is available.</p>
+<h2 class="example">Example</h2>
+
+<p>The <a href="../../object-reference/methodorevents/timer.md"><code>Timer</code></a> event of <code>T</code> has the action <code>1</code>, which ends <code>⎕DQ</code>:</p>
+<pre class="highlight"><code class="language-apl">      'T'⎕WC'Timer'('Interval' 100)('Event' 'Timer' 1)
+      ⎕←⎕DQ'T'
+┌─┬─────┐
+│T│Timer│
+└─┴─────┘</code></pre>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> identifies the objects whose events are processed, as a name, a reference, or a vector of names and references. Each object must be an existing top-level object of one of these types:</p>
+<ul>
+<li><a href="../../object-reference/objects/root.md"><code>Root</code></a></li>
+<li><a href="../../object-reference/objects/form.md"><code>Form</code></a></li>
+<li><a href="../../object-reference/objects/locator.md"><code>Locator</code></a></li>
+<li><a href="../../object-reference/objects/filebox.md"><code>FileBox</code></a></li>
+<li><a href="../../object-reference/objects/msgbox.md"><code>MsgBox</code></a></li>
+<li><a href="../../object-reference/objects/propertysheet.md"><code>PropertySheet</code></a></li>
+<li><a href="../../object-reference/objects/tcpsocket.md"><code>TCPSocket</code></a></li>
+<li><a href="../../object-reference/objects/timer.md"><code>Timer</code></a></li>
+<li><a href="../../object-reference/objects/clipboard.md"><code>Clipboard</code></a></li>
+<li><a href="../../object-reference/objects/menu.md"><code>Menu</code></a>, as a pop-up menu</li>
+</ul>
+<p>The children of these objects are included. Other objects do not respond to the user while <code>⎕DQ</code> runs.</p>
+<p>If <code>Y</code> is <code>#</code>, <code>'#'</code>, or <code>'.'</code>, <code>⎕DQ</code> processes events for all the objects that the current thread owns, including those that it creates while <code>⎕DQ</code> runs. The Root object is owned by thread <code>0</code>, and its events are therefore reported only to thread <code>0</code>.</p>
+<p>If <code>Y</code> is empty, it identifies the object that is the current namespace, which must be one of the types above.</p>
+<p>Any other value of <code>Y</code> signals <code>DOMAIN ERROR</code>.</p>
+<h2 id="actions">Actions</h2>
+<p>Each event of an object has an action, which the object's <a href="../../object-reference/properties/event.md"><code>Event</code></a> property sets, and which determines how <code>⎕DQ</code> processes the event. The action is one of those in the following sections. Its default is <code>0</code>.</p>
+<h3 id="standard-processing">Standard Processing</h3>
+<p>With the action <code>0</code>, <code>⎕DQ</code> performs the standard processing for the object and event. For example, the standard processing of a <a href="../../object-reference/methodorevents/keypress.md"><code>KeyPress</code></a> event in an <a href="../../object-reference/objects/edit.md"><code>Edit</code></a> object shows the character.</p>
+<h4 class="example">Example</h4>
+
+<p>The standard processing of a <a href="../../object-reference/methodorevents/close.md"><code>Close</code></a> event deletes the object. <a href="../nq/"><code>⎕NQ</code></a> queues a <code>Close</code> event, which <code>⎕DQ</code> processes. <code>⎕DQ</code> then ends, because <code>T</code> no longer exists:</p>
+<pre class="highlight"><code class="language-apl">      'T'⎕WC'Timer'('Interval' 60000)
+      ⎕NQ'T' 'Close'
+      ⎕DQ'T'
+      ⎕NC'T'
+0</code></pre>
+<h3 id="disabled-event">Disabled Event</h3>
+<p>With the action <code>¯1</code>, the event is disabled. The standard processing is not performed, or in some cases is reversed.</p>
+<h4 class="example">Example</h4>
+
+<p><code>1∘⎕NQ</code> processes the <code>Close</code> event as <code>⎕DQ</code> would, but <code>T</code> is not deleted:</p>
+<pre class="highlight"><code class="language-apl">      'T'⎕WC'Timer'('Interval' 60000)('Event' 'Close' ¯1)
+      1 ⎕NQ'T' 'Close'
+      ⎕NC'T'
+9</code></pre>
+<h3 id="termination">Termination</h3>
+<p>With the action <code>1</code>, <code>⎕DQ</code> ends, and returns the <a href="#result">event message</a>.</p>
+<h4 class="example">Example</h4>
+
+<p>Event <code>1001</code> is an event of your own, which <code>⎕NQ</code> generates with a parameter:</p>
+<pre class="highlight"><code class="language-apl">      'T'⎕WC'Timer'('Interval' 60000)('Event' 1001 1)
+      ⎕NQ'T' 1001 'done'
+      ⎕←⎕DQ'T'
+┌─┬────┬────┐
+│T│1001│done│
+└─┴────┴────┘</code></pre>
+<h3 id="callback-function">Callback Function</h3>
+<p>With the action <code>'fn'</code> or <code>'fn' A</code>, where <code>A</code> is any array, <code>⎕DQ</code> calls the callback function <code>fn</code> before the standard processing. The callback function receives the event message as its right argument, and <code>A</code>, if it is given, as its left argument. Its result determines the standard processing that follows:</p>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Standard processing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No result, or <code>1</code></td>
+<td>Performed</td>
+</tr>
+<tr>
+<td><code>0</code></td>
+<td>Not performed, or in some cases reversed</td>
+</tr>
+<tr>
+<td>The event message with changed parameters</td>
+<td>Performed with the changed parameters. For example, a callback function for <code>KeyPress</code> events can convert lowercase characters to uppercase.</td>
+</tr>
+</tbody>
+</table>
+<h4 class="example">Example</h4>
+
+<p><code>Tick</code> deletes <code>T</code> on the third <code>Timer</code> event, which ends <code>⎕DQ</code>:</p>
+<pre class="highlight"><code class="language-apl">      n←0
+      ∇ Tick msg
+        n+←1
+        :If n=3
+            ⎕EX'T'
+        :EndIf
+      ∇
+      'T'⎕WC'Timer'('Interval' 50)('Event' 'Timer' 'Tick')
+      ⎕DQ'T'
+      n
+3</code></pre>
+<h3 id="expression">Expression</h3>
+<p>With the action <code>'⍎expr'</code>, <code>⎕DQ</code> performs the standard processing, and then executes the expression <code>expr</code>. The standard processing cannot be changed or prevented.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      'T'⎕WC'Timer'('Interval' 50)('Event' 'Timer' '⍎⎕EX''T''')
+      ⎕DQ'T'
+      ⎕NC'T'
+0</code></pre>
+<h3 id="callback-function-in-a-new-thread">Callback Function in a New Thread</h3>
+<p>With the action <code>'fn&amp;'</code> or <code>'fn&amp;' A</code>, where <code>A</code> is any array, <code>⎕DQ</code> performs the standard processing, and then calls the callback function <code>fn</code> in a new thread, as <a href="../../primitive-operators/spawn/"><em>spawn</em></a> does. The standard processing cannot be changed or prevented.</p>
+<h4 class="example">Example</h4>
+
+<p><code>Report</code> runs in thread <code>1</code>:</p>
+<pre class="highlight"><code class="language-apl">      ∇ Report msg
+        ⎕←'Thread',⎕TID
+        ⎕EX'T'
+      ∇
+      'T'⎕WC'Timer'('Interval' 50)('Event' 'Timer' 'Report&amp;')
+      ⎕DQ'T'
+Thread 1</code></pre>
+<h2 id="result">Result</h2>
+<p><code>⎕DQ</code> ends, and returns the <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> result <code>R</code>, in these cases:</p>
+<ul>
+<li>An event whose action is <code>1</code> occurs. <code>R</code> is then the event message, a nested vector whose first element identifies the object, as its name or a reference to it, and whose second element is the event, as its name or number. Further elements depend on the event, and are described for each event in the <em>Object Reference</em>.</li>
+<li>All the objects that <code>Y</code> names are deleted, for example, with <a href="../ex/"><code>⎕EX</code></a>, on exit from a function that localises their names, or by closing a form. <code>R</code> is then an empty character vector.</li>
+<li><code>Y</code> names a modal object, such as a <code>MsgBox</code>, <code>FileBox</code>, or <code>Locator</code>, and the user has finished with it, for example, by pressing an <strong>OK</strong> button or closing it. With the default actions, <code>R</code> is then an empty character vector.</li>
+</ul>
+<p><code>⎕DQ</code> signals <code>VALUE ERROR</code> if it calls a callback function that is not defined.</p>
+<h3 class="example">Example</h3>
+
+<p>Under Microsoft Windows, <code>⎕DQ</code> shows this message box, and ends when you click <strong>OK</strong>:</p>
+<pre class="highlight"><code class="language-apl">      'M'⎕WC'MsgBox' 'Title' 'Text'
+      ''≡⎕DQ'M'
+1</code></pre>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕DQ DQ

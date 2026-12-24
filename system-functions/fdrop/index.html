@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕FDROP: File Drop Component - Language Reference Guide</title>
+        <title>⎕FDROP: Drop Components - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#file-drop-component-rfdrop-y" class="md-skip">
+        <a href="#drop-components-rfdrop-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕FDROP</code>: File Drop Component
+              <code>⎕FDROP</code>: Drop Components
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9358,7 +9390,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9386,7 +9418,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9470,7 +9502,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9498,7 +9530,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9526,7 +9558,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9554,7 +9586,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9582,7 +9614,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9619,7 +9651,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9637,7 +9669,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9665,10 +9697,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#access-code-32" class="md-nav__link">
+  <a href="#right-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Access code 32
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#component-numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Component Numbers
       
     </span>
   </a>
@@ -9698,7 +9752,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9726,7 +9780,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9754,7 +9808,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9810,7 +9864,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9887,62 +9997,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -9950,7 +10004,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -10006,7 +10060,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -10034,7 +10088,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10062,7 +10116,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10090,7 +10144,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10118,7 +10172,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10195,34 +10277,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10230,7 +10284,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10258,7 +10312,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10286,7 +10340,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10314,7 +10368,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11322,7 +11376,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13254,7 +13308,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13611,14 +13665,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13730,7 +13812,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14059,14 +14141,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14087,14 +14169,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15280,10 +15362,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#access-code-32" class="md-nav__link">
+  <a href="#right-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Access code 32
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#component-numbers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Component Numbers
       
     </span>
   </a>
@@ -15373,40 +15477,55 @@
 
 
 
-<h1 id="file-drop-component-rfdrop-y"><span>File Drop Component</span> <code>{R}←⎕FDROP Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<h2 id="access-code-32">Access code 32</h2>
-<p><code>Y</code> must be a simple integer vector of length 2 or 3 whose elements are:</p>
+<h1 id="drop-components-rfdrop-y"><span>Drop Components</span> <code>{R}←⎕FDROP Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function removes components from the beginning or the end of a component file. <code>⎕FDROP</code> requires <a href="../../programming-reference-guide/component-files/component-files.md#permission-code">access code</a> 32.</p>
+<h2 class="example">Example</h2>
+
+<p>The first two elements of the result of <a href="../fsize/"><code>⎕FSIZE</code></a> are the number of the first component and the number of the next component to be appended:</p>
+<pre class="highlight"><code class="language-apl">      'sales' ⎕FCREATE 1
+      'Jan' 'Feb' 'Mar' 'Apr' ⎕FAPPEND¨1
+      ⎕FDROP 1 1
+      2↑⎕FSIZE 1
+2 5</code></pre>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> is a simple integer vector:</p>
 <table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Content</th>
+</tr>
+</thead>
 <tbody>
 <tr>
-<td><code>[1]</code></td>
-<td>a file tie number</td>
+<td><code>Y[1]</code></td>
+<td>The <a href="../../programming-reference-guide/component-files/component-files.md#tie-numbers">tie number</a> of the file</td>
 </tr>
 <tr>
-<td><code>[2]</code></td>
-<td>a number specifying the position and number of components to be dropped.  A positive value indicates that components are to be removed from the beginning of the file; a negative value indicates that components are to be removed from the end of the file</td>
+<td><code>Y[2]</code></td>
+<td>The number of components to drop, from the beginning of the file if it is positive, and from the end if it is negative</td>
 </tr>
 <tr>
-<td><code>[3]</code></td>
-<td>an optional passnumber which if omitted is assumed to be zero</td>
+<td><code>Y[3]</code> (optional)</td>
+<td>The <a href="../../programming-reference-guide/component-files/component-files.md#file-access-control">passnumber</a>; the default is <code>0</code></td>
 </tr>
 </tbody>
 </table>
-<p>The <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> result of a <code>⎕FDROP</code> is a vector of the numbers of the dropped components. This is analogous to <code>⎕FAPPEND</code> in that the result is potentially useful for updating some sort of dictionary:
-</p><pre class="highlight"><code class="language-apl">      cnos,←vec ⎕FAPPEND¨tie ⍝ Append index to dictionary
+<p>If the file has fewer than <code>|Y[2]</code> components, <code>FILE INDEX ERROR</code> is signalled, and no components are dropped.</p>
+<h2 id="result">Result</h2>
+<p><code>R</code> is a <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> vector of the numbers of the dropped components.</p>
+<h3 class="example">Example</h3>
 
-      cnos~←⎕FDROP tie,-⍴vec ⍝ Remove index from dict.</code></pre>
-<p>The potentially-large result vector is only generated request.</p>
-<h1 class="example">Examples</h1>
-<pre class="highlight"><code class="language-apl">      ⎕FSIZE 1
-1 21 5436 4294967295
+<pre class="highlight"><code class="language-apl">      ⎕←⎕FDROP 1 ¯2
+3 4</code></pre>
+<h2 id="component-numbers">Component Numbers</h2>
+<p>The other components keep their numbers. Because components can be dropped only from the beginning or the end, the component numbers in the file stay consecutive.</p>
+<p>When components are dropped from the end, the next component that <a href="../fappend/"><code>⎕FAPPEND</code></a> writes takes the number of the first component that was dropped.</p>
+<p>Dropping components does not make the file smaller. <a href="../fresize/">Monadic <code>⎕FRESIZE</code></a> compacts the file and releases the space.</p>
+<h3 class="example">Example</h3>
 
-      ⎕FDROP 1 3 ⋄ ⎕FSIZE 1
-4 21 5436 4294967295
-
-      ⎕FDROP 1 ¯2 ⋄ ⎕FSIZE 1
-4 19 5436 4294967295
-</code></pre>
+<pre class="highlight"><code class="language-apl">      ⎕←'March' ⎕FAPPEND 1
+3</code></pre>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕FDROP FDROP
@@ -15443,7 +15562,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../fcreate/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FCREATE&lt;/code&gt;: File Create">
+          <a href="../fcreate/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FCREATE&lt;/code&gt;: Create Component File">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -15453,20 +15572,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                <code>⎕FCREATE</code>: File Create
+                <code>⎕FCREATE</code>: Create Component File
               </div>
             </div>
           </a>
         
         
           
-          <a href="../ferase/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FERASE&lt;/code&gt;: File Erase">
+          <a href="../ferase/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FERASE&lt;/code&gt;: Erase Component File">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                <code>⎕FERASE</code>: File Erase
+                <code>⎕FERASE</code>: Erase Component File
               </div>
             </div>
             <div class="md-footer__button md-icon">

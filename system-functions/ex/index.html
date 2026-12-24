@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕EX: Expunge Object - Language Reference Guide</title>
+        <title>⎕EX: Expunge Objects - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#expunge-object-rex-y" class="md-skip">
+        <a href="#expunge-objects-rex-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕EX</code>: Expunge Object
+              <code>⎕EX</code>: Expunge Objects
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9360,6 +9392,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕EX</code>: Expunge Objects
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -9367,7 +9417,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9376,6 +9426,143 @@
   
 
       </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Running Functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-names" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Names
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#side-effects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Side Effects
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Side Effects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#external-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gui-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GUI Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#namespaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Namespaces
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#triggers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Triggers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -9396,7 +9583,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9480,7 +9667,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9508,7 +9695,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9536,7 +9723,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9564,7 +9751,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9592,7 +9779,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9620,7 +9807,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9648,7 +9835,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9676,7 +9863,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9704,7 +9891,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9760,7 +9947,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9837,62 +10080,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -9900,7 +10087,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -9956,7 +10143,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -9984,7 +10171,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10012,7 +10199,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10040,7 +10227,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10068,7 +10255,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10145,34 +10360,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10180,7 +10367,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10208,7 +10395,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10236,7 +10423,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10264,7 +10451,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11272,7 +11459,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13204,7 +13391,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13561,14 +13748,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13680,7 +13895,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14009,14 +14224,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14037,14 +14252,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15223,6 +15438,130 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Running Functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#local-names" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local Names
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#side-effects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Side Effects
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Side Effects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#external-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        External Variables
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gui-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GUI Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#namespaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Namespaces
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#triggers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Triggers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other Objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -15304,45 +15643,122 @@
 
 
 
-<h1 id="expunge-object-rex-y"><span>Expunge Object</span> <code>{R}←⎕EX Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<p><code>Y</code> must be a simple character scalar, vector or matrix, or a vector of character vectors containing a list of names. <code>R</code> is a simple Boolean vector with one element per name in <code>Y</code>.</p>
-<p>Each name in <code>Y</code> is disassociated from its value if the active referent for the name is a defined function, operator, variable or namespace.</p>
-<p>The value of an element of <code>R</code> is 1 if the corresponding name in <code>Y</code> is now available for use.  This does not necessarily mean that the existing value was erased for that name.  A value of  0 is returned for an ill-formed name or for a distinguished name in <code>Y</code>.  The result is <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a>.</p>
-<h2 class="example">Examples</h2>
-<pre class="highlight"><code class="language-apl">      ⎕EX'VAR'
-      +⎕EX'FOO' '⎕IO' 'X' '123'
-1 0 1 0</code></pre>
-<p>If a named object is being executed the existing value will continue to be used until its execution is completed.  However, the name becomes available immediately for other use.</p>
-<h2 class="example">Examples</h2>
-<pre class="highlight"><code class="language-apl">      )SI
-#.FOO[1]*
+<h1 id="expunge-objects-rex-y"><span>Expunge Objects</span> <code>{R}←⎕EX Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function disassociates names from their values, which makes the names available for other use.</p>
+<h2 class="example">Example</h2>
 
-      ⎕VR'FOO'
-     ∇ R←FOO
-[1]    R←10
-     ∇
-      +⎕EX'FOO'
-1
+<pre class="highlight"><code class="language-apl">      Cost←100
+      ⎕EX'Cost'
+      ⎕NC'Cost'
+0</code></pre>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> is the names, as a character scalar or vector containing one name, a character matrix with one name in each row, or a vector of character vectors with one name in each item. Any other value signals <code>DOMAIN ERROR</code>.</p>
+<h2 id="result">Result</h2>
+<p>The <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> result <code>R</code> is a Boolean vector with an element for each name in <code>Y</code>, which is <code>1</code> if the name is now available for use, whether it had a value or not. An element is <code>0</code> for a name that is not valid, a system name, or a label.</p>
+<h3 class="example">Example</h3>
+
+<p><code>FOO</code> and <code>X</code> have no values, and <code>⎕IO</code> and <code>123</code> cannot be expunged:</p>
+<pre class="highlight"><code class="language-apl">      ⎕←⎕EX'FOO' '⎕IO' 'X' '123'
+1 0 1 0</code></pre>
+<h2 id="running-functions">Running Functions</h2>
+<p>A running or suspended function or operator whose name is expunged continues to run until it completes, but the name is available for other use immediately.</p>
+<h3 class="example">Example</h3>
+
+<p><a href="../stop/"><code>⎕STOP</code></a> suspends <code>FOO</code> before its first line. After <code>FOO</code> is expunged, <code>FOO</code> names a variable, while the suspended function completes with its own result:</p>
+<pre class="highlight"><code class="language-apl">      ∇ R←FOO
+        R←10
+      ∇
+      1 ⎕STOP'FOO'
+      FOO
+
+FOO[1]
+      ⎕EX'FOO'
       )SI
 #.FOO[1]*
-
-     ∇FOO[⎕]
-defn error
-
       FOO←1 2 3
       →⎕LC
 10
       FOO
 1 2 3</code></pre>
-<p>If a named object is an external variable, the external array is disassociated from the name:
-</p><pre class="highlight"><code class="language-apl">      ⎕XT'F'
-FILES/COSTS
-      ⎕EX'F' ⋄ ⎕XT'F'</code></pre>
-<p>If the named object is a GUI object, the object and all its children are deleted and removed from the screen. The expression <code>⎕EX'.'</code> deletes all GUI objects owned by the current thread in the Root namespace <strong>but not</strong> those in sub-namespaces. In addition, if this expression is executed by thread 0, it resets all the properties of  <code>'.'</code> to their default values. Furthermore, any unprocessed events in the event queue are discarded.</p>
-<p>If the named object is a shared variable, the variable is retracted.</p>
-<p>If the named object is the last remaining external function of an auxiliary process, the AP is terminated.</p>
-<p>If the named object is the last reference into a dynamic link library, the DLL is freed.</p>
-<p>If the named object is a <a href="../../programming-reference-guide/triggers/triggers.md">Trigger</a>, the name is disconnected from the Trigger Function and the Trigger Function will not be invoked when the Trigger is reassigned. The connection can be re-established by re-fixing the Trigger Function.</p>
+<h2 id="local-names">Local Names</h2>
+<p>Expunging a name that a running function localises removes its local value. The global value of the name is not affected.</p>
+<h3 class="example">Example</h3>
+
+<pre class="highlight"><code class="language-apl">      ∇ R←Local;X
+        X←'local'
+        ⎕EX'X'
+        R←⎕NC'X'
+      ∇
+      X←'global'
+      Local
+0
+      X
+global</code></pre>
+<h2 id="side-effects">Side Effects</h2>
+<p>Expunging the following objects has side effects beyond making their names available.</p>
+<h3 id="external-variables">External Variables</h3>
+<p>The external array is disassociated from the name, but its file remains.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      'ext'⎕XT'V'
+      V←1 2 3
+      ⎕EX'V'
+      'ext'⎕XT'V'
+      V
+1 2 3</code></pre>
+<h3 id="gui-objects">GUI Objects</h3>
+<p>The object and all its children are deleted, and removed from the screen.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      'T'⎕WC'Timer'('Interval' 60000)
+      'T.C'⎕WC'Timer'('Interval' 60000)
+      ⎕EX'T'
+      ⎕NC'T'
+0</code></pre>
+<p>Under Microsoft Windows, the expression <code>⎕EX'.'</code> deletes all the GUI objects that the current thread owns in the root namespace, but not those in other namespaces. If thread <code>0</code> executes it, it also resets all the properties of the Root object to their default values. Any unprocessed events in the event queue are discarded. The result is <code>0</code>, because <code>'.'</code> itself is not expunged.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      'F'⎕WC'Form' 'Root test'
+      'T'⎕WC'Timer'('Interval' 60000)
+      'ns'⎕NS''
+      'ns.F2'⎕WC'Form' 'Namespace test'
+      '.'⎕WS'Event' 1001 1
+      ⎕←⎕EX'.'
+0
+      ⎕NC↑'F' 'T' 'ns.F2'
+0 0 9
+      '.'⎕WG'Event'
+0 0</code></pre>
+<h3 id="namespaces">Namespaces</h3>
+<p>The name no longer refers to the namespace. The namespace itself remains while other references to it exist.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      Config←(Width:80)
+      C←Config
+      ⎕EX'Config'
+      C.Width
+80</code></pre>
+<h3 id="triggers">Triggers</h3>
+<p>If the name is a <a href="../../programming-reference-guide/triggers/triggers.md">trigger</a>, it is disconnected from the trigger function, which is not called when the name is assigned again. Fixing the trigger function again connects the name to it again.</p>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      ∇ Trig args
+        :Implements Trigger X
+        ⎕←'triggered'
+      ∇
+      X←1
+triggered
+      ⎕EX'X'
+      X←2
+      ⎕FX ⎕NR'Trig'
+      X←3
+triggered</code></pre>
+<h3 id="other-objects">Other Objects</h3>
+<ul>
+<li>A shared variable is retracted, as <a href="../svr/"><code>⎕SVR</code></a> does.</li>
+<li>If the name is the last remaining external function of an auxiliary process, the auxiliary process is terminated.</li>
+<li>If the name is the last reference into a dynamic link library, the library is freed.</li>
+</ul>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕EX EX
@@ -15396,13 +15812,13 @@ FILES/COSTS
         
         
           
-          <a href="../exception/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕EXCEPTION&lt;/code&gt;: Exception">
+          <a href="../exception/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕EXCEPTION&lt;/code&gt;: .NET Exception">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                <code>⎕EXCEPTION</code>: Exception
+                <code>⎕EXCEPTION</code>: .NET Exception
               </div>
             </div>
             <div class="md-footer__button md-icon">

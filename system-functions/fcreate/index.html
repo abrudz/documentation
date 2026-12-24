@@ -23,7 +23,7 @@
     
     
       
-        <title>⎕FCREATE: File Create - Language Reference Guide</title>
+        <title>⎕FCREATE: Create Component File - Language Reference Guide</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#file-create-rx-fcreate-y" class="md-skip">
+        <a href="#create-component-file-rx-fcreate-y" class="md-skip">
           Skip to content
         </a>
       
@@ -105,7 +105,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              <code>⎕FCREATE</code>: File Create
+              <code>⎕FCREATE</code>: Create Component File
             
           </span>
         </div>
@@ -8119,6 +8119,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -8518,7 +8522,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕ATX</code>: Extended Attributes
+    <code>⎕ATX</code>: Extended Object Attributes
   
 
     
@@ -8798,7 +8802,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CR</code>: Canonical Representation
+    <code>⎕CR</code>: Canonical Representation of Function
   
 
     
@@ -8826,7 +8830,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕CS</code>: Change Space
+    <code>⎕CS</code>: Change Namespace
   
 
     
@@ -8931,14 +8935,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../cy/" class="md-nav__link">
+      <a href="../cy-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕CY</code>: Copy Workspace
+    <code>⎕CY</code>: Copy Definitions from Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cy-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕CY</code>: Copy Objects from Workspace
   
 
     
@@ -9022,7 +9054,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DF</code>: Display Form
+    <code>⎕DF</code>: Display Format
   
 
     
@@ -9050,7 +9082,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DIV</code>: Division Method
+    <code>⎕DIV</code>: Division Behaviour
   
 
     
@@ -9162,7 +9194,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕DQ</code>: Dequeue Events
+    <code>⎕DQ</code>: Dequeue and Process Events
   
 
     
@@ -9302,7 +9334,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EM</code>: Event Message
+    <code>⎕EM</code>: Event Messages
   
 
     
@@ -9358,7 +9390,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EX</code>: Expunge Object
+    <code>⎕EX</code>: Expunge Objects
   
 
     
@@ -9386,7 +9418,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕EXCEPTION</code>: Exception
+    <code>⎕EXCEPTION</code>: .NET Exception
   
 
     
@@ -9470,7 +9502,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAPPEND</code>: File Append Component
+    <code>⎕FAPPEND</code>: Append Component to File
   
 
     
@@ -9498,7 +9530,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FAVAIL</code>: File System Available
+    <code>⎕FAVAIL</code>: Component File System Availability
   
 
     
@@ -9526,7 +9558,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCHK</code>: File Check and Repair
+    <code>⎕FCHK</code>: Check/Repair Component File
   
 
     
@@ -9554,7 +9586,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCOPY</code>: File Copy
+    <code>⎕FCOPY</code>: Copy Component File
   
 
     
@@ -9591,7 +9623,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9609,7 +9641,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FCREATE</code>: File Create
+    <code>⎕FCREATE</code>: Create Component File
   
 
     
@@ -9637,10 +9669,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#automatic-tie-number-allocation" class="md-nav__link">
+  <a href="#left-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Automatic Tie Number Allocation
+        Left Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#access-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Access Matrix
       
     </span>
   </a>
@@ -9655,6 +9720,78 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Variant Options">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#principal-option" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Principal Option
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-j" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: J
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: C
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-z" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: Z
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-u" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: U
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-s" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: S
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -9681,7 +9818,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FDROP</code>: File Drop Component
+    <code>⎕FDROP</code>: Drop Components
   
 
     
@@ -9709,7 +9846,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FERASE</code>: File Erase
+    <code>⎕FERASE</code>: Erase Component File
   
 
     
@@ -9737,7 +9874,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHIST</code>: File History
+    <code>⎕FHIST</code>: Component File History
   
 
     
@@ -9765,7 +9902,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FHOLD</code>: File Hold
+    <code>⎕FHOLD</code>: Component File Hold
   
 
     
@@ -9821,7 +9958,63 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FLIB</code>: Component File Library
+    <code>⎕FLIB</code>: List Component Files
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnames/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNAMES</code>: Tied Component File Names
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fnums/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FNUMS</code>: Component File Tie Numbers
   
 
     
@@ -9898,62 +10091,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fnames/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNAMES</code>: File Names
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../fnums/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FNUMS</code>: File Numbers
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fprops/" class="md-nav__link">
         
   
@@ -9961,7 +10098,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FPROPS</code>: File Properties
+    <code>⎕FPROPS</code>: Component File Properties
   
 
     
@@ -10017,7 +10154,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDAC</code>: File Read Access
+    <code>⎕FRDAC</code>: Read File Access Matrix
   
 
     
@@ -10045,7 +10182,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRDCI</code>: File Read Component Information
+    <code>⎕FRDCI</code>: Read Component Information
   
 
     
@@ -10073,7 +10210,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREAD</code>: File Read Component
+    <code>⎕FREAD</code>: Read Component
   
 
     
@@ -10101,7 +10238,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FRENAME</code>: File Rename
+    <code>⎕FRENAME</code>: Rename Component File
   
 
     
@@ -10129,7 +10266,35 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FREPLACE</code>: File Replace Component
+    <code>⎕FREPLACE</code>: Replace Component
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fsize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕FSIZE</code>: Component File Size
   
 
     
@@ -10206,34 +10371,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../fsize/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    <code>⎕FSIZE</code>: File Size
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../fstac/" class="md-nav__link">
         
   
@@ -10241,7 +10378,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTAC</code>: File Set Access
+    <code>⎕FSTAC</code>: Set Component File Access Matrix
   
 
     
@@ -10269,7 +10406,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FSTIE</code>: File Share Tie
+    <code>⎕FSTIE</code>: Share-Tie Component File
   
 
     
@@ -10297,7 +10434,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FTIE</code>: Exclusive File Tie
+    <code>⎕FTIE</code>: Exclusive-Tie Component File
   
 
     
@@ -10325,7 +10462,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕FUNTIE</code>: File Untie
+    <code>⎕FUNTIE</code>: Untie Component Files
   
 
     
@@ -11333,7 +11470,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕NR</code>: Nested Representation
+    <code>⎕NR</code>: Nested Representation of Function
   
 
     
@@ -13265,7 +13402,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕THIS</code>: This Space
+    <code>⎕THIS</code>: Current Namespace
   
 
     
@@ -13622,14 +13759,42 @@
   
   
     <li class="md-nav__item">
-      <a href="../ucs/" class="md-nav__link">
+      <a href="../ucs-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕UCS</code>: Unicode Convert
+    <code>⎕UCS</code>: Convert Unicode Code Point
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ucs-dyadic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    <code>⎕UCS</code>: Convert Unicode Representation
   
 
     
@@ -13741,7 +13906,7 @@
   <span class="md-ellipsis">
     
   
-    <code>⎕VR</code>: Vector Representation
+    <code>⎕VR</code>: Vector Representation of Function
   
 
     
@@ -14070,14 +14235,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../set-external-variable/" class="md-nav__link">
+      <a href="../xt-monadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Set External Variable
+    <code>⎕XT</code>: Query External Variable
   
 
     
@@ -14098,14 +14263,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../query-external-variable/" class="md-nav__link">
+      <a href="../xt-dyadic/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    <code>⎕XT</code>: Query External Variable
+    <code>⎕XT</code>: Associate External Variable
   
 
     
@@ -15291,10 +15456,43 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#automatic-tie-number-allocation" class="md-nav__link">
+  <a href="#left-argument" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Automatic Tie Number Allocation
+        Left Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#right-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Right Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#result" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Result
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#access-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Access Matrix
       
     </span>
   </a>
@@ -15309,6 +15507,78 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Variant Options">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#principal-option" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Principal Option
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-j" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: J
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: C
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-z" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: Z
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-u" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: U
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#variant-option-s" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Variant Option: S
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -15395,128 +15665,167 @@
 
 
 
-<h1 id="file-create-rx-fcreate-y"><span>File Create</span> <code>{R}←X ⎕FCREATE Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
-<p><code>Y</code> must be a simple integer scalar or a 1 or 2 element vector:  </p>
-<ul>
-<li>The first element is the <em>file tie number</em>. The <em>file tie number</em> must not be the tie number associated with another tied file.</li>
-<li>The second element, if specified, must be <code>64</code>. </li>
-</ul>
+<h1 id="create-component-file-rx-fcreate-y"><span>Create Component File</span> <code>{R}←X ⎕FCREATE Y</code><a href="/key-to-notation"><svg xmlns="http://www.w3.org/2000/svg" fill="white" height="32" viewbox="-4 0 16 24" width="32"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></a></h1>
+<p>This function creates a component file and <a href="../ftie/">ties it for exclusive use</a>. The new file has no components.</p>
+<h2 class="example">Example</h2>
+
+<pre class="highlight"><code class="language-apl">      'sales' ⎕FCREATE 1
+      ⎕FNAMES
+sales
+      ⎕NEXISTS 'sales.dcf'
+1</code></pre>
+<h2 id="left-argument">Left Argument</h2>
+<p><code>X</code> is the name of the new file, as a character scalar or vector, or a two-element vector of the name and the maximum size of the file in bytes.</p>
+<p>The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the first extension in the <a href="../../dyalog-configuration-guide/configuration-parameters/cfext.md">CFEXT</a> configuration parameter is added, which is <code>.dcf</code> unless CFEXT is set. If a file with the name already exists, <code>FILE NAME ERROR</code> is signalled.</p>
+<p>A maximum size of <code>0</code>, or no maximum size, means the largest size that a component file can have. The maximum size applies until <a href="../fresize/"><code>⎕FRESIZE</code></a> changes it, and an update that would make the file larger signals <code>FILE FULL</code>.</p>
+<h3 class="example">Example</h3>
+
+<p>The fourth element of the result of <a href="../fsize/"><code>⎕FSIZE</code></a> is the maximum size:</p>
+<pre class="highlight"><code class="language-apl">      'costs' 200000 ⎕FCREATE 2
+      ⎕FSIZE 2
+1 1 304 200000</code></pre>
+<h2 id="right-argument">Right Argument</h2>
+<p><code>Y</code> is a simple integer scalar or vector:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>⊃Y</code></td>
+<td>The <a href="../../programming-reference-guide/component-files/component-files.md#tie-numbers">tie number</a>, from <code>1</code> to <code>2147483647</code>, or <code>0</code></td>
+</tr>
+<tr>
+<td><code>2⊃Y</code> (optional)</td>
+<td><code>64</code>, the span of the file</td>
+</tr>
+</tbody>
+</table>
+<p>If <code>⊃Y</code> is <code>0</code>, the system allocates the available tie number closest to zero. Otherwise, <code>⊃Y</code> must not be the tie number of a tied file, or <code>FILE TIE ERROR</code> is signalled.</p>
 <div class="admonition legacy">
 <p class="admonition-title">Legacy</p>
-<p>The second element of <code>Y</code> sets the span of the file which in earlier versions of Dyalog could be <code>32</code> or <code>64</code>. Small-span (32-bit) component files can no longer be created; this element is retained for backwards compatibility purposes.</p>
+<p>The second element of <code>Y</code> sets the span of the file, which in earlier versions of Dyalog could be <code>32</code> or <code>64</code>. Small-span (32-bit) component files can no longer be created; this element is retained for backwards compatibility purposes.</p>
 </div>
-<p><code>X</code> must be either:</p>
-<ol>
-<li>a simple character scalar or vector which specifies the name of the file to be created. If no file extension is supplied, the first extension specified by the   <strong>CFEXT</strong> parameter will be added. See <a href="../../windows-installation-and-configuration-guide/configuration-parameters/configuration-parameters.md"> CFEXT</a>.</li>
-<li>a vector of length 1 or 2 whose items are:- a simple character scalar or vector as above.</li>
-<li>an integer scalar specifying the file size limit in bytes.</li>
-</ol>
-<p>The newly created file is tied for exclusive use.</p>
-<p>The <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> result of <code>⎕FCREATE</code> is the tie number of the new file.</p>
-<h2 id="automatic-tie-number-allocation">Automatic Tie Number Allocation</h2>
-<p>A tie number of 0 as argument to a create or tie operation, allocates, and returns as an explicit result, the first (closest to zero) available tie number. This allows you to simplify code. For example:</p>
-<p>from:
-</p><pre class="highlight"><code class="language-apl">
-      tie←1+⌈/0,⎕FNUM     ⍝ With next available number,
-      file ⎕FCREATE tie   ⍝ ... create file.
-</code></pre>
-<p>to:
-</p><pre class="highlight"><code class="language-apl">
-      tie←file ⎕FCREATE 0 ⍝ Create with first available..</code></pre>
-<h2 class="example">Examples</h2>
-<pre class="highlight"><code class="language-apl">
-      '..\BUDGET\SALES'    ⎕FCREATE 2    ⍝ Windows
-      '../budget/SALES.85' ⎕FCREATE 2    ⍝ UNIX
+<h2 id="result">Result</h2>
+<p><code>R</code> is the tie number of the new file, and is <a href="../../programming-reference-guide/introduction/results.md#shy-results">shy</a> unless <code>⊃Y</code> is <code>0</code>.</p>
+<h3 class="example">Example</h3>
 
-      'COSTS' 200000 ⎕FCREATE 4         ⍝ max size 200000
-</code></pre>
+<pre class="highlight"><code class="language-apl">      'expenses' ⎕FCREATE 0
+3</code></pre>
+<h2 id="access-matrix">Access Matrix</h2>
+<p>The new file has an empty <a href="../../programming-reference-guide/component-files/component-files.md#file-access-control">access matrix</a>. This gives its owner full access with passnumber <code>0</code>, and gives other users no access. <code>⎕FCREATE</code> itself is not subject to access control.</p>
+<h3 class="example">Example</h3>
+
+<pre class="highlight"><code class="language-apl">      ⍴⎕FRDAC 1
+0 3</code></pre>
 <h2 id="variant-options">Variant Options</h2>
-<p><code>⎕FCREATE</code> sets the properties of the newly created file through variant options, summarised in <a href="#variantoptionsforfcreate">Table 1</a>. These are the file properties described in <a href="../fprops/">File Properties</a>.</p>
+<p><code>⎕FCREATE</code> supports five variant options, <code>J</code>, <code>C</code>, <code>Z</code>, <code>U</code>, and <code>S</code>, specified using the <em>variant</em> operator <a href="../../primitive-operators/variant/"><code>⍠</code></a>, summarised in <a href="#variantoptionsforfcreate">Table 1</a>, and described in detail beneath it. Each option sets one of the <a href="../fprops/">properties</a> of the new file. The principal option sets <code>J</code> and <code>C</code> together.</p>
 <table id="variantoptionsforfcreate">
 <caption style="caption-side:top">Table 1: Variant options for <code>⎕FCREATE</code> </caption><thead>
 <tr>
 <th>Variant Option</th>
-<th>Valid Values</th>
-<th>Default</th>
+<th align="center">Value</th>
 <th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>'J'</code></td>
-<td><code>0</code>, <code>1</code>, <code>2</code>, or <code>3</code></td>
-<td><code>1</code></td>
-<td>Sets the journaling level.</td>
+<td><a href="#principal-option">Principal option</a></td>
+<td align="center"><code>1</code>, <code>2</code>, or <code>3</code></td>
+<td><code>J</code> is the value, and <code>C</code> is <code>1</code></td>
 </tr>
 <tr>
-<td><code>'C'</code></td>
-<td><code>0</code> or <code>1</code></td>
-<td><code>1</code></td>
-<td>Sets the checksum level.</td>
+<td rowspan="2" valign="middle"><a href="#variant-option-j"><code>J</code></a></td>
+<td align="center"><code>0</code></td>
+<td>No journaling</td>
 </tr>
 <tr>
-<td><code>'Z'</code></td>
-<td><code>0</code> or <code>1</code></td>
-<td><code>0</code></td>
-<td>Sets compression.</td>
+<td align="center"><code>1</code><br><small>(default)</small></td>
+<td>Journaling level <code>1</code></td>
 </tr>
 <tr>
-<td><code>'U'</code></td>
-<td><code>0</code> or <code>1</code></td>
-<td><code>1</code></td>
-<td>Sets Unicode support.</td>
+<td rowspan="2" valign="middle"><em>-  -</em></td>
+<td align="center"><code>2</code></td>
+<td>Journaling level <code>2</code></td>
 </tr>
 <tr>
-<td><code>'S'</code></td>
-<td><code>64</code></td>
-<td><code>64</code></td>
-<td>Sets the file size (span).</td>
+<td align="center"><code>3</code></td>
+<td>Journaling level <code>3</code></td>
+</tr>
+<tr>
+<td rowspan="2" valign="middle"><a href="#variant-option-c"><code>C</code></a></td>
+<td align="center"><code>0</code></td>
+<td>No checksums</td>
+</tr>
+<tr>
+<td align="center"><code>1</code><br><small>(default)</small></td>
+<td>Checksums</td>
+</tr>
+<tr>
+<td rowspan="2" valign="middle"><a href="#variant-option-z"><code>Z</code></a></td>
+<td align="center"><code>0</code><br><small>(default)</small></td>
+<td>No compression</td>
+</tr>
+<tr>
+<td align="center"><code>1</code></td>
+<td>Compression</td>
+</tr>
+<tr>
+<td rowspan="2" valign="middle"><a href="#variant-option-u"><code>U</code></a></td>
+<td align="center"><code>0</code></td>
+<td>Characters are written as arrays of type 82</td>
+</tr>
+<tr>
+<td align="center"><code>1</code><br><small>(default)</small></td>
+<td>Characters are written as Unicode arrays</td>
+</tr>
+<tr>
+<td><a href="#variant-option-s"><code>S</code></a></td>
+<td align="center"><code>64</code><br><small>(default)</small></td>
+<td>Large span</td>
 </tr>
 </tbody>
 </table>
-<p>The principal option is a number that sets journaling (<code>'J'</code>) and checksum (<code>'C'</code>) together:</p>
-<table>
-<thead>
-<tr>
-<th>Principal option</th>
-<th>Effect</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>0</code></td>
-<td>sets <code>('J' 0) ('C' 0)</code>, which signals a <code>DOMAIN ERROR</code> as this combination is no longer supported</td>
-</tr>
-<tr>
-<td><code>1</code></td>
-<td>sets <code>('J' 1) ('C' 1)</code></td>
-</tr>
-<tr>
-<td><code>2</code></td>
-<td>sets <code>('J' 2) ('C' 1)</code></td>
-</tr>
-<tr>
-<td><code>3</code></td>
-<td>sets <code>('J' 3) ('C' 1)</code></td>
-</tr>
-</tbody>
-</table>
-<p>See also: <a href="../fprops/">File Properties </a>.</p>
-<h2 class="example">Examples</h2>
-<pre class="highlight"><code class="language-apl">      'newfile' (⎕FCREATE⍠3) 0
-1
-      'SEUJCZ' ⎕FPROPS 1
-64 0 1 3 1 0
-</code></pre>
-<p>Alternatively:
-</p><pre class="highlight"><code class="language-apl">      JFCREATE←⎕FCREATE ⍠ 3</code></pre>
-<p>will name a variant of <code>⎕FCREATE</code> which will create component file with level 3 journaling, and checksum enabled. Then:
-</p><pre class="highlight"><code class="language-apl">      'newfile'JFCREATE 0
-1</code></pre>
 <div class="admonition info">
 <p class="admonition-title">Information</p>
-<p>Component files that have both journalling and checksum properties set to <code>0</code> have been deprecated, and it is no longer possible to create files with this combination of properties. For information on how to identify code that creates component files that have both journalling and checksum properties set to <code>0</code> in your existing codebase, see the <a href="../../release-notes/announcements/deprecated-functionality.md">Release Notes</a>.</p>
+<p>Component files that have both journaling and checksum properties set to <code>0</code> have been deprecated, and it is no longer possible to create files with this combination of properties. <a href="../../release-notes/announcements/deprecated-functionality.md#deprecated-functionality-scheduled-for-removal">Deprecated Functionality</a> in the Release Notes explains how to identify code that creates such files in an existing codebase.</p>
 </div>
+<h3 id="principal-option">Principal Option</h3>
+<p>The principal option is <code>1</code>, <code>2</code>, or <code>3</code>, and sets <code>J</code> and <code>C</code> together:</p>
+<ul>
+<li><code>1</code> – sets <code>('J' 1)('C' 1)</code>.</li>
+<li><code>2</code> – sets <code>('J' 2)('C' 1)</code>.</li>
+<li><code>3</code> – sets <code>('J' 3)('C' 1)</code>.</li>
+</ul>
+<h4 class="example">Example</h4>
+
+<pre class="highlight"><code class="language-apl">      'journal' (⎕FCREATE⍠3) 4
+      'JC' ⎕FPROPS 4
+3 1</code></pre>
+<h3 id="variant-option-j">Variant Option: <code>J</code></h3>
+<p>The <code>J</code> variant option sets the journaling level of the new file, which protects it against damage when the APL process or the operating system ends abnormally. The level is an integer from <code>0</code> to <code>3</code>. Every level except <code>1</code> requires the <a href="#variant-option-c"><code>C</code></a> property of the new file to be <code>1</code>, or <code>DOMAIN ERROR</code> is signalled. The default is <code>1</code>, unless the <a href="../../dyalog-configuration-guide/configuration-parameters/apl-fcreate-props-j.md">APL_FCREATE_PROPS_J</a> configuration parameter sets another level.</p>
+<h3 id="variant-option-c">Variant Option: <code>C</code></h3>
+<p>The <code>C</code> variant option (a Boolean) specifies whether the components of the new file have checksums, which <a href="../fchk/"><code>⎕FCHK</code></a> uses to repair a damaged file. The option can be <code>0</code> only if the journaling level of the new file is <code>1</code>. The default is <code>1</code>, unless the <a href="../../dyalog-configuration-guide/configuration-parameters/apl-fcreate-props-c.md">APL_FCREATE_PROPS_C</a> configuration parameter sets <code>0</code>.</p>
+<h3 id="variant-option-z">Variant Option: <code>Z</code></h3>
+<p>The <code>Z</code> variant option (a Boolean) specifies whether components are compressed when they are written to the new file. The default is <code>0</code>.</p>
+<h4 class="example">Example</h4>
+
+<p>The third element of the result of <a href="../fsize/"><code>⎕FSIZE</code></a> is the size of the file in bytes. The same data takes less space in a compressed file than in the uncompressed file <code>sales</code>:</p>
+<pre class="highlight"><code class="language-apl">      'archive' (⎕FCREATE⍠'Z' 1) 5
+      data←1000⍴'January'
+      data ⎕FAPPEND 1
+      data ⎕FAPPEND 5
+      ⎕FSIZE 1
+1 2 2096 1.844674407E19
+      ⎕FSIZE 5
+1 2 1216 1.844674407E19</code></pre>
+<h3 id="variant-option-u">Variant Option: <code>U</code></h3>
+<p>The <code>U</code> variant option (a Boolean) specifies whether characters are written to the new file as Unicode arrays. If it is <code>0</code>, they are written as arrays whose <a href="../dr/"><code>⎕DR</code></a> type is 82. The default is <code>1</code> in the Unicode edition and <code>0</code> in the Classic edition.</p>
+<h3 id="variant-option-s">Variant Option: <code>S</code></h3>
+<p>The <code>S</code> variant option sets the span of the new file. The only valid value is <code>64</code>, which is the default.</p>
 <!-- Hidden search keywords -->
 <div style="display: none;">
   ⎕FCREATE FCREATE
@@ -15553,7 +15862,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../fcopy/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FCOPY&lt;/code&gt;: File Copy">
+          <a href="../fcopy/" class="md-footer__link md-footer__link--prev" aria-label="Previous: &lt;code&gt;⎕FCOPY&lt;/code&gt;: Copy Component File">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -15563,20 +15872,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                <code>⎕FCOPY</code>: File Copy
+                <code>⎕FCOPY</code>: Copy Component File
               </div>
             </div>
           </a>
         
         
           
-          <a href="../fdrop/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FDROP&lt;/code&gt;: File Drop Component">
+          <a href="../fdrop/" class="md-footer__link md-footer__link--next" aria-label="Next: &lt;code&gt;⎕FDROP&lt;/code&gt;: Drop Components">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                <code>⎕FDROP</code>: File Drop Component
+                <code>⎕FDROP</code>: Drop Components
               </div>
             </div>
             <div class="md-footer__button md-icon">
