@@ -397,6 +397,8 @@ These are archaic or deprecated facilities that are retained for backwards compa
 |[`⎕VR`](vr.md)     |Vector Representation   |Monadic function|[`⎕ATX`](atx.md) can provide source as typed|
 |[`⎕XT`](query-external-variable.md)   |Query External variable  |Monadic function|[`⎕MAP`](map.md) or [component files](../../programming-reference-guide/introduction/component-files.md)|
 |[`⎕XT`](set-external-variable.md)   |Associate External variable|Dyadic function|[`⎕MAP`](map.md) or [component files](../../programming-reference-guide/introduction/component-files.md)|
+|[`⎕AT`](at-monadic.md)|Object Attributes for Dyalog|Monadic function|`⎕ATX` supports many more attributes|
+|[`⎕AT`](at-dyadic.md)|Object Attributes for APL2|Dyadic function|`⎕ATX` supports many more attributes|
 
 ## System Variables
 
