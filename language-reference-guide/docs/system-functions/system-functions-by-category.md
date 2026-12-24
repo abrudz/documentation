@@ -372,6 +372,12 @@ These constitute the [shared variable](../../interface-guide/dde/shared-variable
 |[`⎕SVQ`](svq.md)|Shared Variable Query[†](#archaic-and-deprecated)|Monadic function|
 |[`⎕SVR`](svr.md)|Retract offer[†](#archaic-and-deprecated)|Monadic function|
 |[`⎕SVS`](svs.md)|Query Shared Variable State[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕SVC`](svc-monadic.md)|Query Shared Variable Access Control|Monadic function|
+|[`⎕SVC`](svc-dyadic.md)|Set Shared Variable Access Control|Dyadic function|
+|[`⎕SVO`](svo-monadic.md)|Query Shared Variable Degree of Coupling|Monadic function|
+|[`⎕SVO`](svo-dyadic.md)|Offer Shared Variable|Dyadic function|
+|[`⎕SVQ`](svq.md)|Query Shared Variable|Monadic function|
+|[`⎕SVR`](svr.md)|Retract Shared Variable Offer|Monadic function|
 
 ## Features for Classic
 
