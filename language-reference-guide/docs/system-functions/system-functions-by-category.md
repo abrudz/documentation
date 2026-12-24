@@ -320,7 +320,7 @@ These are facilities to ensure proper timing in the relationship between threads
 
 |Name     |Description         |Form|
 |---------|--------------------|-----|
-|[`⎕DL`](dl.md)      |Delay execution            |Function|
+|[`⎕DL`](dl.md)      |Delay                      |Monadic function|
 |[`⎕TALLOC`](talloc-allocate.md)|Allocate Token Range|Monadic function|
 |[`⎕TALLOC`](talloc-deallocate.md)|De-allocate Token Range|Dyadic function|
 |[`⎕TALLOC`](talloc-ranges.md)|Query Allocated Token Ranges|Ambivalent function|
