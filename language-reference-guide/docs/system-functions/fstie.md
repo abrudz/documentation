@@ -22,7 +22,7 @@ January
 
 ## Left Argument
 
-`X` is the name of an existing file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the extensions in the [CFEXT](../../windows-installation-and-configuration-guide/configuration-parameters/cfext.md) configuration parameter are tried in turn until the file is found.
+`X` is the name of an existing file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the extensions in the [CFEXT](../../dyalog-configuration-guide/configuration-parameters/cfext.md) configuration parameter are tried in turn until the file is found.
 
 If this task has already tied the file, or another task has tied it exclusively, `FILE TIED` is signalled.
 

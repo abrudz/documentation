@@ -224,15 +224,15 @@ These are APL interfaces to various facilities outside Dyalog.
 
 |Name    |Description                                             |Form|
 |--------|--------------------------------------------------------|----|
-|[`⎕CMD`](execute-windows-command.md)  |Execute the Windows Command Processor or another program[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕CMD`](start-windows-auxiliary-processor.md)  |Start a Windows Auxiliary Processor[†](#archaic-and-deprecated)|Dyadic function|
+|[`⎕CMD`](cmd-monadic.md)  |Call Windows Command Processor[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕CMD`](cmd-dyadic.md)  |Start a Windows Auxiliary Processor[†](#archaic-and-deprecated)|Dyadic function|
 |[`⎕MAP`](map-monadic.md)  |Map Array File                                          |Monadic function|
 |[`⎕MAP`](map-dyadic.md)  |Map Raw Data File                                       |Dyadic function|
 |[`⎕NA`](na.md)   |Declare a DLL function                                  |Ambivalent function|
 |[`⎕R`](r.md)    |Replace                                                 |Dyadic operator|
 |[`⎕S`](s.md)    |Search                                                  |Dyadic operator|
-|[`⎕SH`](execute-unix-command.md)   |Execute a Unix command or another program[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕SH`](start-unix-auxiliary-processor.md)   |Start a Unix Auxiliary Processor[†](#archaic-and-deprecated)|Dyadic function|
+|[`⎕SH`](sh-monadic.md)   |Call Unix Command Processor[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕SH`](sh-dyadic.md)   |Start a Unix Auxiliary Processor[†](#archaic-and-deprecated)|Dyadic function|
 |[`⎕SHELL`](shell.md)|Execute a shell command or another program              |Monadic function|
 |[`⎕USING`](using.md)|Microsoft .NET Search Path                              |Variable|
 
@@ -260,15 +260,15 @@ These create, control, and manipulate component files.
 |[`⎕FREAD`](fread.md)   |Read Component             |Monadic function|
 |[`⎕FRENAME`](frename.md) |Rename Component File      |Dyadic function|
 |[`⎕FREPLACE`](freplace.md)|Replace Component          |Dyadic function|
-|[`⎕FSIZE`](fsize.md)   |Component File Size        |Monadic function|
 |[`⎕FRESIZE`](fresize-monadic.md) |Compact Component File     |Monadic function|
 |[`⎕FRESIZE`](fresize-dyadic.md) |Resize Component File      |Dyadic function|
+|[`⎕FSIZE`](fsize.md)   |Component File Size        |Monadic function|
 |[`⎕FSTAC`](fstac.md)   |Set Component File Access Matrix|Dyadic function|
 |[`⎕FSTIE`](fstie.md)   |Share-Tie Component File   |Dyadic function|
 |[`⎕FTIE`](ftie.md)    |Exclusive-Tie Component File|Dyadic function|
 |[`⎕FUNTIE`](funtie.md)  |Untie Component Files      |Monadic function|
-|[`⎕XT`](query-external-variable.md)   |Query External Variable[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕XT`](set-external-variable.md)   |Associate External Variable[†](#archaic-and-deprecated)|Dyadic function|
+|[`⎕XT`](xt-monadic.md)   |Query External Variable[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕XT`](xt-dyadic.md)   |Associate External Variable[†](#archaic-and-deprecated)|Dyadic function|
 
 ## Native Files
 
@@ -369,19 +369,13 @@ These constitute the [shared variable](../../interface-guide/dde/shared-variable
 
 |Name  |Description                |Form|
 |------|---------------------------|-----|
-|[`⎕SVC`](set-access-control.md)|Set access Control[†](#archaic-and-deprecated)|Dyadic function|
-|[`⎕SVC`](query-access-control.md)|Query access Control[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕SVO`](shared-variable-offer.md)|Shared Variable Offer[†](#archaic-and-deprecated)|Dyadic function|
-|[`⎕SVO`](query-degree-of-coupling.md)|Query degree of coupling[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕SVQ`](svq.md)|Shared Variable Query[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕SVR`](svr.md)|Retract offer[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕SVC`](svc-monadic.md)|Query Shared Variable Access Control[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕SVC`](svc-dyadic.md)|Set Shared Variable Access Control[†](#archaic-and-deprecated)|Dyadic function|
+|[`⎕SVO`](svo-monadic.md)|Query Shared Variable Degree of Coupling[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕SVO`](svo-dyadic.md)|Offer Shared Variable[†](#archaic-and-deprecated)|Dyadic function|
+|[`⎕SVQ`](svq.md)|Query Shared Variable[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕SVR`](svr.md)|Retract Shared Variable Offer[†](#archaic-and-deprecated)|Monadic function|
 |[`⎕SVS`](svs.md)|Query Shared Variable State[†](#archaic-and-deprecated)|Monadic function|
-|[`⎕SVC`](svc-monadic.md)|Query Shared Variable Access Control|Monadic function|
-|[`⎕SVC`](svc-dyadic.md)|Set Shared Variable Access Control|Dyadic function|
-|[`⎕SVO`](svo-monadic.md)|Query Shared Variable Degree of Coupling|Monadic function|
-|[`⎕SVO`](svo-dyadic.md)|Offer Shared Variable|Dyadic function|
-|[`⎕SVQ`](svq.md)|Query Shared Variable|Monadic function|
-|[`⎕SVR`](svr.md)|Retract Shared Variable Offer|Monadic function|
 
 ## Features for Classic
 
@@ -389,14 +383,11 @@ These are relevant only for the Classic (non-Unicode) edition and dealing with i
 
 |Name     |Description                |Form|
 |---------|---------------------------|-----|
-|[`⎕NXLATE`](nxlate.md)  |Specify Translation Table[†](#archaic-and-deprecated)|Ambivalent function|
-|[`⎕Ⓐ` or `⎕Á`](underscored-alphabetic-characters.md) |Underscored Alphabetic Characters[†](#archaic-and-deprecated)|Constant|
+|[`⎕NXLATE`](nxlate-monadic.md)  |Query Native File Translation Vector[†](#archaic-and-deprecated)|Monadic function|
+|[`⎕NXLATE`](nxlate-dyadic.md)  |Set Native File Translation Vector[†](#archaic-and-deprecated)|Dyadic function|
+|[`⎕Á`](underscored-alphabetic-characters.md) |Underscored Uppercase Alphabet[†](#archaic-and-deprecated)|Constant|
 |[`⎕AV`](av.md)   |Atomic Vector[†](#archaic-and-deprecated)|Constant|
-|[`⎕AVU`](avu.md)  |Atomic Vector - Unicode[†](#archaic-and-deprecated)|Variable|
-|[`⎕Á`](underscored-alphabetic-characters.md) |Underscored Uppercase Alphabet|Constant|
-|[`⎕NXLATE`](nxlate-monadic.md)  |Query Native File Translation Vector|Monadic function|
-|[`⎕NXLATE`](nxlate-dyadic.md)  |Set Native File Translation Vector|Dyadic function|
-|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping   |Variable|
+|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping[†](#archaic-and-deprecated)|Variable|
 
 ## Archaic and Deprecated
 
@@ -404,44 +395,36 @@ These are archaic or deprecated facilities that are retained for backwards compa
 
 |Name    |Description                      |Form|Alternative|
 |--------|---------------------------------|----|-----------|
-|[`⎕Ⓐ` or `⎕Á`](underscored-alphabetic-characters.md)|Underscored Alphabetic Characters|Constant|[`⎕UCS`](ucs.md) on code points|
-|[`⎕AT`](at.md)     |Object Attributes       |Ambivalent function|[`⎕ATX`](atx.md) supports many more attributes|
+|[`⎕Ⓐ` or `⎕Á`](underscored-alphabetic-characters.md)|Underscored Uppercase Alphabet|Constant|[`⎕UCS`](ucs.md) on code points|
+|[`⎕AT`](at-monadic.md)|Object Attributes for Dyalog|Monadic function|`⎕ATX` supports many more attributes|
+|[`⎕AT`](at-dyadic.md)|Object Attributes for APL2|Dyadic function|`⎕ATX` supports many more attributes|
 |[`⎕AV`](av.md)   |Atomic Vector              |Constant|[`⎕UCS`](ucs.md) converts to/from code points|
-|[`⎕AVU`](avu.md)  |Atomic Vector - Unicode         |Variable|Unicode data needs no translation|
-|[`⎕CMD`](execute-windows-command.md)  |Execute the Windows Command Processor or another program|Monadic function|[`⎕SHELL`](shell.md) is interruptible, can separate output streams, and has lots of advanced options|
-|[`⎕CMD`](start-windows-auxiliary-processor.md)  |Start a Windows Auxiliary Processor|Dyadic function|DLL/shared libraries via [`⎕NA`](na.md)|
+|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping         |Variable|Unicode data needs no translation|
+|[`⎕CMD`](cmd-monadic.md)  |Call Windows Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
+|[`⎕CMD`](cmd-dyadic.md)  |Start a Windows Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
 |[`⎕CR`](cr.md)     |Canonical Representation of Function|Monadic function|[`⎕ATX`](atx.md) can provide source as typed|
 |[`⎕DM`](dm.md)       |Diagnostic Message    |Constant|[`⎕DMX.DM`](dmx.md) is thread-safe|
 |[`⎕EN`](en.md)       |Event Number          |Constant|[`⎕DMX.EN`](dmx.md) is thread-safe|
-|[`⎕EXPORT`](export.md)|Export objects       |Ambivalent function|Use full (absolute or relative) [namespace paths](../../programming-reference-guide/introduction/namespaces/namespace-syntax.md)|
+|[`⎕EXPORT`](export-monadic.md)|Query Export Type    |Monadic function|Use full (absolute or relative) namespace paths|
+|[`⎕EXPORT`](export-dyadic.md)|Set Export Type      |Dyadic function|Use full (absolute or relative) namespace paths|
 |[`⎕FX`](fx.md)     |Fix definition          |Monadic function|[`⎕FIX`](fix.md) saves source as typed|
 |[`⎕NR`](nr.md)     |Nested Representation of Function|Monadic function|[`⎕ATX`](atx.md) can provide source as typed|
 |[`⎕NXLATE`](nxlate.md)  |Specify Translation Table |Ambivalent function|[`⎕NGET`](nget.md) and [`⎕NPUT`](nput.md) read and write Unicode text files|
 |[`⎕PATH`](path.md)  |Search Path            |Variable|Use full (absolute or relative) [namespace paths](../../programming-reference-guide/introduction/namespaces/namespace-syntax.md)|
-|[`⎕SH`](execute-unix-command.md)   |Execute a Unix command or another program|Monadic function|[`⎕SHELL`](shell.md) is interruptible, can separate output streams, and has lots of advanced options|
-|[`⎕SH`](start-unix-auxiliary-processor.md)   |Start a Unix Auxiliary Processor|Dyadic function|DLL/shared libraries via [`⎕NA`](na.md)|
+|[`⎕SH`](sh-monadic.md)   |Call Unix Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
+|[`⎕SH`](sh-dyadic.md)   |Start a Unix Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
 |[`⎕SRC`](src.md)      |Source        |Monadic function|[`⎕ATX`](atx.md) can provide source for non-objects|
-|[`⎕SVC`](set-access-control.md)|Set access Control         |Dyadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
-|[`⎕SVC`](query-access-control.md)|Query access Control       |Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
-|[`⎕SVO`](shared-variable-offer.md)|Shared Variable Offer      |Dyadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
-|[`⎕SVO`](query-degree-of-coupling.md)|Query degree of coupling   |Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
-|[`⎕SVQ`](svq.md)|Shared Variable Query      |Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
+|[`⎕SVC`](svc-monadic.md)|Query Shared Variable Access Control|Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
+|[`⎕SVC`](svc-dyadic.md)|Set Shared Variable Access Control|Dyadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
+|[`⎕SVO`](svo-monadic.md)|Query Shared Variable Degree of Coupling|Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
+|[`⎕SVO`](svo-dyadic.md)|Offer Shared Variable|Dyadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
+|[`⎕SVQ`](svq.md)|Query Shared Variable      |Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
 |[`⎕SVR`](svr.md)|Retract offer              |Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
 |[`⎕SVS`](svs.md)|Query Shared Variable State|Monadic function|[Jarvis](https://dyalog.github.io/Jarvis/) or [.NET](../../dotnet-interface-guide/index.md) or [COM](../../interface-guide/ole-client/introduction.md)|
 |[`⎕TC`](tc.md)   |Terminal Control           |Constant|<code><a href="../ucs/">⎕UCS</a> 8 10 13</code>|
 |[`⎕VR`](vr.md)     |Vector Representation of Function|Monadic function|[`⎕ATX`](atx.md) can provide source as typed|
-|[`⎕XT`](query-external-variable.md)   |Query External Variable  |Monadic function|[`⎕MAP`](map.md) or [component files](../../programming-reference-guide/introduction/component-files.md)|
-|[`⎕XT`](set-external-variable.md)   |Associate External Variable|Dyadic function|[`⎕MAP`](map.md) or [component files](../../programming-reference-guide/introduction/component-files.md)|
-|[`⎕AT`](at-monadic.md)|Object Attributes for Dyalog|Monadic function|`⎕ATX` supports many more attributes|
-|[`⎕AT`](at-dyadic.md)|Object Attributes for APL2|Dyadic function|`⎕ATX` supports many more attributes|
-|[`⎕CMD`](cmd-monadic.md)  |Call Windows Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
-|[`⎕CMD`](cmd-dyadic.md)  |Start a Windows Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
-|[`⎕EXPORT`](export-monadic.md)|Query Export Type    |Monadic function|Use full (absolute or relative) namespace paths|
-|[`⎕EXPORT`](export-dyadic.md)|Set Export Type      |Dyadic function|Use full (absolute or relative) namespace paths|
 |[`⎕XT`](xt-monadic.md)   |Query External Variable  |Monadic function|`⎕MAP` or [component files](../../programming-reference-guide/introduction/component-files.md)|
 |[`⎕XT`](xt-dyadic.md)   |Associate External Variable|Dyadic function|`⎕MAP` or [component files](../../programming-reference-guide/introduction/component-files.md)|
-|[`⎕SH`](sh-monadic.md)   |Call Unix Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
-|[`⎕SH`](sh-dyadic.md)   |Start a Unix Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
 
 ## System Variables
 
@@ -455,8 +438,7 @@ A system variable can never be undefined. Default values are assigned to all sys
 
 |Name           |Description                               |Scope      |
 |---------------|-----------------------------------------|-----------|
-|[`⎕AVU`](avu.md)  |Atomic Vector – Unicode[†](#archaic-and-deprecated)|Namespace  |
-|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping        |Namespace  |
+|[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping[†](#archaic-and-deprecated)|Namespace  |
 |[`⎕CT`](ct.md)    |Comparison Tolerance                |Namespace  |
 |[`⎕DCT`](dct.md)  |Decimal Comparison Tolerance              |Namespace  |
 |[`⎕DIV`](div.md)  |Division Behaviour                  |Namespace  |

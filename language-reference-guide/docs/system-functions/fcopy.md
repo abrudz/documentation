@@ -20,7 +20,7 @@ January
 
 ## Left Argument
 
-`X` is the name of the new file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the first extension in the [CFEXT](../../windows-installation-and-configuration-guide/configuration-parameters/cfext.md) configuration parameter is added, which is `.dcf` unless CFEXT is set. If a file with the name already exists, `FILE NAME ERROR` is signalled.
+`X` is the name of the new file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the first extension in the [CFEXT](../../dyalog-configuration-guide/configuration-parameters/cfext.md) configuration parameter is added, which is `.dcf` unless CFEXT is set. If a file with the name already exists, `FILE NAME ERROR` is signalled.
 
 ## Right Argument
 

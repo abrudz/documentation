@@ -21,7 +21,7 @@ sales
 
 `X` is the name of the new file, as a character scalar or vector, or a two-element vector of the name and the maximum size of the file in bytes.
 
-The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the first extension in the [CFEXT](../../windows-installation-and-configuration-guide/configuration-parameters/cfext.md) configuration parameter is added, which is `.dcf` unless CFEXT is set. If a file with the name already exists, `FILE NAME ERROR` is signalled.
+The name follows the conventions of the operating system, and can be a relative or absolute path. If the name has no extension, the first extension in the [CFEXT](../../dyalog-configuration-guide/configuration-parameters/cfext.md) configuration parameter is added, which is `.dcf` unless CFEXT is set. If a file with the name already exists, `FILE NAME ERROR` is signalled.
 
 A maximum size of `0`, or no maximum size, means the largest size that a component file can have. The maximum size applies until [`⎕FRESIZE`](fresize.md) changes it, and an update that would make the file larger signals `FILE FULL`.
 
@@ -113,11 +113,11 @@ The principal option is `1`, `2`, or `3`, and sets `J` and `C` together:
 
 ### Variant Option: `J`
 
-The `J` variant option sets the journaling level of the new file, which protects it against damage when the APL process or the operating system ends abnormally. The level is an integer from `0` to `3`. Every level except `1` requires the [`C`](#variant-option-c) property of the new file to be `1`, or `DOMAIN ERROR` is signalled. The default is `1`, unless the [APL_FCREATE_PROPS_J](../../windows-installation-and-configuration-guide/configuration-parameters/apl-fcreate-props-j.md) configuration parameter sets another level.
+The `J` variant option sets the journaling level of the new file, which protects it against damage when the APL process or the operating system ends abnormally. The level is an integer from `0` to `3`. Every level except `1` requires the [`C`](#variant-option-c) property of the new file to be `1`, or `DOMAIN ERROR` is signalled. The default is `1`, unless the [APL_FCREATE_PROPS_J](../../dyalog-configuration-guide/configuration-parameters/apl-fcreate-props-j.md) configuration parameter sets another level.
 
 ### Variant Option: `C`
 
-The `C` variant option (a Boolean) specifies whether the components of the new file have checksums, which [`⎕FCHK`](fchk.md) uses to repair a damaged file. The option can be `0` only if the journaling level of the new file is `1`. The default is `1`, unless the [APL_FCREATE_PROPS_C](../../windows-installation-and-configuration-guide/configuration-parameters/apl-fcreate-props-c.md) configuration parameter sets `0`.
+The `C` variant option (a Boolean) specifies whether the components of the new file have checksums, which [`⎕FCHK`](fchk.md) uses to repair a damaged file. The option can be `0` only if the journaling level of the new file is `1`. The default is `1`, unless the [APL_FCREATE_PROPS_C](../../dyalog-configuration-guide/configuration-parameters/apl-fcreate-props-c.md) configuration parameter sets `0`.
 
 ### Variant Option: `Z`
 

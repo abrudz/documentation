@@ -11,7 +11,6 @@ search:
 |[`⍞`](../quotequad-input.md)|Character Input|Variable|
 |[`⍞`](../quotequad-output.md)|Message Output|Variable|
 |[`⎕A`](../a.md)   |Uppercase Alphabet|Constant|
-|[`⎕A`](../a.md)   |Uppercase Alphabet|Constant|
 |[`⎕Á`](../underscored-alphabetic-characters.md) |Underscored Uppercase Alphabet|Constant|
 |[`⎕AI`](../ai.md)      |Account Information        |Constant|
 |[`⎕AN`](../an.md)      |Account Name               |Constant|
@@ -65,10 +64,10 @@ search:
 |[`⎕FHOLD`](../fhold.md)   |Component File Hold        |Ambivalent function|
 |[`⎕FIX`](../fix.md)      |Fix           |Ambivalent function|
 |[`⎕FLIB`](../flib.md)    |List Component Files       |Monadic function|
-|[`⎕FNAMES`](../fnames.md)  |Tied Component File Names  |Constant|
-|[`⎕FNUMS`](../fnums.md)   |Component File Tie Numbers |Constant|
 |[`⎕FMT`](../fmt-monadic.md)  |Resolve Display Format                    |Monadic function|
 |[`⎕FMT`](../fmt-dyadic.md)  |Format Array                               |Dyadic function|
+|[`⎕FNAMES`](../fnames.md)  |Tied Component File Names  |Constant|
+|[`⎕FNUMS`](../fnums.md)   |Component File Tie Numbers |Constant|
 |[`⎕FPROPS`](../fprops.md)  |Component File Properties  |Dyadic function|
 |[`⎕FR`](../fr.md) |Floating-Point Representation|Variable|
 |[`⎕FRDAC`](../frdac.md)   |Read File Access Matrix    |Monadic function|
@@ -76,9 +75,9 @@ search:
 |[`⎕FREAD`](../fread.md)   |Read Component             |Monadic function|
 |[`⎕FRENAME`](../frename.md) |Rename Component File      |Dyadic function|
 |[`⎕FREPLACE`](../freplace.md)|Replace Component          |Dyadic function|
-|[`⎕FSIZE`](../fsize.md)   |Component File Size        |Monadic function|
 |[`⎕FRESIZE`](../fresize-monadic.md) |Compact Component File     |Monadic function|
 |[`⎕FRESIZE`](../fresize-dyadic.md) |Resize Component File      |Dyadic function|
+|[`⎕FSIZE`](../fsize.md)   |Component File Size        |Monadic function|
 |[`⎕FSTAC`](../fstac.md)   |Set Component File Access Matrix|Dyadic function|
 |[`⎕FSTIE`](../fstie.md)   |Share-Tie Component File   |Dyadic function|
 |[`⎕FTIE`](../ftie.md)    |Exclusive-Tie Component File|Dyadic function|
@@ -217,5 +216,3 @@ search:
 |[`⎕XSI`](../xsi.md)   |Extended State Indicator |Constant|
 |[`⎕XT`](../xt-monadic.md)   |Query External Variable  |Monadic function|
 |[`⎕XT`](../xt-dyadic.md)   |Associate External Variable|Dyadic function|
-|[`⎕XT`](../query-external-variable.md)   |Query External Variable  |Monadic function|
-|[`⎕XT`](../set-external-variable.md)   |Associate External Variable|Dyadic function|

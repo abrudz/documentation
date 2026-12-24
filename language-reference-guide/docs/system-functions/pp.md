@@ -11,7 +11,7 @@ search:
 
 - monadic functions: [`⍕`](../primitive-functions/format.md)
 - system functions: [`⎕FMT`](fmt-monadic.md)
-- other syntax: [`⎕`](evaluated-input-output.md) and [`⍞`](character-input-output.md) output
+- other syntax: [`⎕`](quad-output.md) and [`⍞`](quotequad-output.md) output
 
 <h2 class="example">Example</h2>
 
@@ -25,7 +25,7 @@ search:
 
 ## Value
 
-`⎕PP` is an integer from `1` to `34`. Any other value signals `DOMAIN ERROR`. The configuration parameter [**DEFAULT_PP**](../../windows-installation-and-configuration-guide/configuration-parameters/default-pp.md) sets the value in a clear workspace, and its default is `10`.
+`⎕PP` is an integer from `1` to `34`. Any other value signals `DOMAIN ERROR`. The configuration parameter [**DEFAULT_PP**](../../dyalog-configuration-guide/configuration-parameters/default-pp.md) sets the value in a clear workspace, and its default is `10`.
 
 `⎕PP` does not apply to integers, unless they are stored as floating-point numbers. That is the case for an integer in a simple numeric array that also holds non-integers, and for an integer that is too large for an integer [data representation](dr.md). A floating-point number whose integer part has more digits than `⎕PP` is displayed in scaled form.
 
@@ -48,8 +48,9 @@ If `⎕PP` is `17` or more when [`⎕FR`](fr.md) is `645`, or `34` when `⎕FR` 
 `⎕PP` does not apply in the following contexts:
 
 - [Array notation output](../../programming-reference-guide/introduction/arrays/display-of-arrays.md#array-notation) (when `]APLAN.Output` is on)
-- [`⎕JSON`](json.md) export
+- [`⎕JSON`](json-export.md) export
 - [`⎕CSV`](csv-dyadic.md) export
+- [`⎕XML`](xml-export.md) export
 
 ## Scope
 

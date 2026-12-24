@@ -298,7 +298,6 @@ nav:
           - Standard Output: system-functions/quad-output.md
           - '<code>⎕A</code>: Uppercase Alphabet': system-functions/a.md
           - '<code>⎕Á</code>: Underscored Uppercase Alphabet': system-functions/underscored-alphabetic-characters.md
-          - '<code>⎕A</code>: Uppercase Alphabet': system-functions/a.md
           - '<code>⎕AI</code>: Account Information': system-functions/ai.md
           - '<code>⎕AN</code>: Account Name': system-functions/an.md
           - '<code>⎕ARBIN</code>: Arbitrary Input': system-functions/arbin.md
@@ -505,7 +504,6 @@ nav:
           - '<code>⎕XSI</code>: Extended State Indicator': system-functions/xsi.md
           - '<code>⎕XT</code>: Query External Variable': system-functions/xt-monadic.md
           - '<code>⎕XT</code>: Associate External Variable': system-functions/xt-dyadic.md
-          - '<code>⎕XT</code>: Associate External Variable': system-functions/set-external-variable.md
   - System Commands:
       - System Commands: system-commands/index.md
       - System Commands (A-Z):

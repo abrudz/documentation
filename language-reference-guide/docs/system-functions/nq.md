@@ -104,7 +104,7 @@ With `X` of `2`, an event gets its standard processing immediately, but no callb
 0
 ```
 
-The [`Root`](../../object-reference/objects/root.md) object has a method [`GetEnvironment`](../../object-reference/methodorevents/getenvironment.md), which reports the value of a configuration parameter, here [**MAXWS**](../../windows-installation-and-configuration-guide/configuration-parameters/maxws.md) at its default value:
+The [`Root`](../../object-reference/objects/root.md) object has a method [`GetEnvironment`](../../object-reference/methodorevents/getenvironment.md), which reports the value of a configuration parameter, here [**MAXWS**](../../dyalog-configuration-guide/configuration-parameters/maxws.md) at its default value:
 
 ```apl
       ⎕←2 ⎕NQ # 'GetEnvironment' 'MAXWS'

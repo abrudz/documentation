@@ -227,7 +227,7 @@ Codes `54` and `55` also apply to a definition that was fixed from a script that
 |Code|Attribute|Default|
 |----|---------|-------|
 |`60`|The source as it was typed|`0⍴⊂''`|
-|`61`|The normalised source, as with the configuration parameters [**AUTOFORMAT**](../../windows-installation-and-configuration-guide/configuration-parameters/autoformat.md) set to `1` and [**TABSTOPS**](../../windows-installation-and-configuration-guide/configuration-parameters/tabstops.md) set to `4`|`0⍴⊂''`|
+|`61`|The normalised source, as with the configuration parameters [**AUTOFORMAT**](../../dyalog-configuration-guide/configuration-parameters/autoformat.md) set to `1` and [**TABSTOPS**](../../dyalog-configuration-guide/configuration-parameters/tabstops.md) set to `4`|`0⍴⊂''`|
 |`62`|The source as it was typed, or else the normalised source|`0⍴⊂''`|
 
 A dfn or dop that is assigned in the Session has no source as it was typed, so code `60` reports an empty vector for it, and code `62` reports its normalised source.

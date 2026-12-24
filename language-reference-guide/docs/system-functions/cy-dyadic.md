@@ -47,7 +47,7 @@ contents
 
 ## Right Argument
 
-`Y` is the name of a saved workspace or session file, as a character scalar or vector, following the [rules for workspace names](../../programming-reference-guide/introduction/workspaces.md). If the name has no extension, the extension given by the [**WSEXT**](../../windows-installation-and-configuration-guide/configuration-parameters/wsext.md) configuration parameter is implied. If the name has no directory, the [**WSPATH**](../../windows-installation-and-configuration-guide/configuration-parameters/wspath.md) configuration parameter determines where the workspace is searched for.
+`Y` is the name of a saved workspace or session file, as a character scalar or vector, following the [rules for workspace names](../../programming-reference-guide/introduction/workspaces.md). If the name has no extension, the extension given by the [**WSEXT**](../../dyalog-configuration-guide/configuration-parameters/wsext.md) configuration parameter is implied. If the name has no directory, the [**WSPATH**](../../dyalog-configuration-guide/configuration-parameters/wspath.md) configuration parameter determines where the workspace is searched for.
 
 If `Y` does not identify a workspace or session file that can be read, `⎕CY` signals `DOMAIN ERROR`.
 

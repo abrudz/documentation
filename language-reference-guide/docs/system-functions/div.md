@@ -35,7 +35,7 @@ DOMAIN ERROR: Divide by zero
 - `0` – division by zero signals `DOMAIN ERROR`, except that `0÷0` is `1` (default).
 - `1` – division by zero gives `0`, `0÷0` included.
 
-Any other value signals `DOMAIN ERROR`. The configuration parameter [**DEFAULT_DIV**](../../windows-installation-and-configuration-guide/configuration-parameters/default-div.md) sets the value in a clear workspace.
+Any other value signals `DOMAIN ERROR`. The configuration parameter [**DEFAULT_DIV**](../../dyalog-configuration-guide/configuration-parameters/default-div.md) sets the value in a clear workspace.
 
 ## Scope
 

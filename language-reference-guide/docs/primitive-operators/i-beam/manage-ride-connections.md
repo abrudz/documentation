@@ -18,7 +18,7 @@ If `Y` is `1`, then the interpreter attempts to enable Ride, using the value of 
 
 If `Y` is a character vector and Ride is currently disabled, then the current initialisation string is unconditionally replaced by the contents of `Y`. If Ride is currently enabled, the initialisation string is not replaced, and `R` will have the value `¯2`.
 
-The initialisation string has the same syntax as the value of the [**RIDE_INIT**](../../../windows-installation-and-configuration-guide/configuration-parameters/ride-init.md) configuration parameter.
+The initialisation string has the same syntax as the value of the [**RIDE_INIT**](../../../dyalog-configuration-guide/configuration-parameters/ride-init.md) configuration parameter.
 
 The configuration parameter **RIDE_INIT** can still be used to establish the initial value of the Ride initialisation string.
 

@@ -18,7 +18,7 @@ sales2026
 
 ## Left Argument
 
-`X` is the new name of the file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path, including one in another directory. If the name has no extension, the first extension in the [CFEXT](../../windows-installation-and-configuration-guide/configuration-parameters/cfext.md) configuration parameter is added, which is `.dcf` unless CFEXT is set.
+`X` is the new name of the file, as a character scalar or vector. The name follows the conventions of the operating system, and can be a relative or absolute path, including one in another directory. If the name has no extension, the first extension in the [CFEXT](../../dyalog-configuration-guide/configuration-parameters/cfext.md) configuration parameter is added, which is `.dcf` unless CFEXT is set.
 
 If a file with the new name already exists, `FILE NAME ERROR` is signalled.
 
