@@ -56,6 +56,7 @@ nav:
   - The APL Command Line: apl-command-line.md
   - APL Exit Codes: apl-exit-codes.md
   - Dyalog Serial Number: dyalog-serial-number.md
+      - default_fr: configuration-parameters/default-fr.md
   - Registry SubFolders: registry-subfolders.md
   - Configuration Files: configuration-files.md
   - Window Captions: window-captions.md

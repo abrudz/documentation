@@ -128,7 +128,7 @@ Certain primitives and system functions have behaviour that is customised global
 |------|-----------------------------------------|
 |[`⎕CT`](ct.md) |Comparison Tolerance         |
 |[`⎕DCT`](dct.md)|Decimal Comp Tolerance      |
-|[`⎕DIV`](div.md)|Division Method             |
+|[`⎕DIV`](div.md)|Division Behaviour          |
 |[`⎕FR`](fr.md) |Floating-Point Representation|
 |[`⎕IO`](io.md) |Index Origin                 |
 |[`⎕ML`](ml.md) |Migration Level              |
@@ -161,7 +161,7 @@ Table: Implicit Arguments { #Implicit_Arguments }
 
 [^5]: that is, some extended error messages take `⎕IO` into account
 
-Tolerant comparisons depend on `⎕FR` to select which of `⎕CT` and `⎕DCT` is used. Even  intolerant comparison depends on `⎕FR` in the case of comparing DECFs: If two DECFs are different but correspond to the same double, then they will be treated as unequal when `⎕FR` is `1287` but equal when it is `645`.
+Tolerant comparisons depend on `⎕FR` to select which of `⎕CT` and `⎕DCT` is used. Even intolerant comparison depends on `⎕FR` in the case of comparing DECFs: If two DECFs are different but correspond to the same double, then they will be treated as unequal when `⎕FR` is `1287` but equal when it is `645`.
 
 ## System Constants
 
@@ -279,7 +279,7 @@ These create and manipulate files of any type as well as directories.
 |[`⎕NCREATE`](ncreate.md) |Create a File                                                |Dyadic function|
 |[`⎕NDELETE`](ndelete.md) |Delete a File or Directory                                   |Ambivalent function|
 |[`⎕NERASE`](nerase.md)  |Erase a File                                                 |Dyadic function|
-|[`⎕NEXISTS`](nexists.md) |Discover whether or not a file or directory exists           |Monadic function|
+|[`⎕NEXISTS`](nexists.md) |Discover whether a file or directory exists                  |Monadic function|
 |[`⎕NGET`](nget.md)    |Read Text File                                               |Ambivalent function|
 |[`⎕NINFO`](ninfo.md)   |Query or set information about one or more files and/or directories|Ambivalent function|
 |[`⎕NLOCK`](nlock.md)   |Lock a region of a file                                      |Dyadic function|
@@ -454,7 +454,7 @@ A system variable can never be undefined. Default values are assigned to all sys
 |[`⎕AVU`](avu.md)  |Atomic Vector Unicode Mapping        |Namespace  |
 |[`⎕CT`](ct.md)    |Comparison Tolerance                |Namespace  |
 |[`⎕DCT`](dct.md)  |Decimal Comparison Tolerance              |Namespace  |
-|[`⎕DIV`](div.md)  |Division Method                     |Namespace  |
+|[`⎕DIV`](div.md)  |Division Behaviour                  |Namespace  |
 |[`⎕FR`](fr.md)    |Floating-Point Representation       |Namespace  |
 |[`⎕IO`](io.md)    |Index Origin                        |Namespace  |
 |[`⎕LX`](lx.md)    |Latent Expression                   |Workspace  |

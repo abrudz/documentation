@@ -37,7 +37,7 @@ search:
 |[`⎕D`](../d.md)   |Digits                          |Variable|
 |[`⎕DCT`](../dct.md)|Decimal Comp Tolerance      |Variable|
 |[`⎕DF`](../df.md)       |Display Format |Monadic function|
-|[`⎕DIV`](../div.md)|Division Method             |Variable|
+|[`⎕DIV`](../div.md)|Division Behaviour          |Variable|
 |[`⎕DL`](../dl.md)      |Delay execution            |Function|
 |[`⎕DM`](../dm.md)       |Diagnostic Message    |Constant|
 |[`⎕DMX`](../dmx.md)      |Extended Diagnostic Message                     |Reference|
@@ -104,7 +104,7 @@ search:
 |[`⎕NDELETE`](../ndelete.md) |Delete a File or Directory                                   |Ambivalent function|
 |[`⎕NERASE`](../nerase.md)  |Erase a File                                                 |Dyadic function|
 |[`⎕NEW`](../new.md)      |New Instance  |Monadic function|
-|[`⎕NEXISTS`](../nexists.md) |Discover whether or not a file or directory exists           |Monadic function|
+|[`⎕NEXISTS`](../nexists.md) |Discover whether a file or directory exists                  |Monadic function|
 |[`⎕NGET`](../nget.md)    |Read Text File                                               |Ambivalent function|
 |[`⎕NINFO`](../ninfo.md)   |Query or set information about one or more files and/or directories|Ambivalent function|
 |[`⎕NL`](../nl.md)    |Name List                |Monadic function|
