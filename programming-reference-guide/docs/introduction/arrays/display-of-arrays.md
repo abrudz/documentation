@@ -151,7 +151,7 @@ Arrays (including namespaces) can be displayed in the session using [array notat
 ```
 In the [Microsoft Windows IDE](../../../windows-ui-guide/index.md) it can also be toggled on and off using the ![](../../img/session_arraynotation.png){width=20 height=20 vertical-align:text-bottom} icon on the Session toolbar.
 
-To enable the display of output using array notation when starting a Dyalog session, set the [APLAN_FOR_OUTPUT](../../../dyalog-configuration-guide/configuration-parameters/aplan-for-output.md) configuration parameter to `1`.
+To enable the display of output using array notation when starting a Dyalog session, set the [APLAN_FOR_OUTPUT](../../../windows-installation-and-configuration-guide/configuration-parameters/aplan-for-output.md) configuration parameter to `1`.
 
 ## Obtaining Textual Representations
 
@@ -160,8 +160,8 @@ The following approaches produce character data from an array rather than displa
 | Method | Description | [`⎕PP`](../../../language-reference-guide/system-functions/pp.md) applies? |
 |--------|-------------|------------------------|
 | [`⍕`](../../../language-reference-guide/primitive-functions/format.md) | Character array identical to normal session display using `⎕←` | Yes |
-| ([`⎕FMT`](../../../language-reference-guide/system-functions/format-monadic.md)) | Character matrix similar to session display using `⍞←` | Yes |
-| [`⎕JSON`](../../../language-reference-guide/system-functions/json-export.md) export | Conversion to a JSON character vector | No |
+| ([`⎕FMT`](../../../language-reference-guide/system-functions/fmt-monadic.md)) | Character matrix similar to session display using `⍞←` | Yes |
+| [`⎕JSON`](../../../language-reference-guide/system-functions/json.md) export | Conversion to a JSON character vector | No |
 | [`⎕CSV`](../../../language-reference-guide/system-functions/csv.md) export | Conversion to a CSV array or file | No |
 
 ## Print Width

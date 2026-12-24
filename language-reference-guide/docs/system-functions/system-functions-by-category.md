@@ -179,8 +179,8 @@ These are tools to convert between common representations of data.
 |[`⎕DR`](dr-monadic.md)   |Query Data Representation    |Monadic function|
 |[`⎕DR`](dr-dyadic.md)   |Transform Data Representation |Dyadic function|
 |[`⎕DT`](dt.md)   |Datetime                                              |Dyadic function|
-|[`⎕FMT`](format-monadic.md)  |Resolve display                           |Monadic function|
-|[`⎕FMT`](format-dyadic.md)  |Format array                               |Dyadic function|
+|[`⎕FMT`](fmt-monadic.md)  |Resolve Display Format                    |Monadic function|
+|[`⎕FMT`](fmt-dyadic.md)  |Format Array                               |Dyadic function|
 |[`⎕JSON`](json-import.md) |Import JSON                                         |Ambivalent function|
 |[`⎕JSON`](json-export.md) |Export JSON                                         |Ambivalent function|
 |[`⎕TS`](ts.md)      |Timestamp                                          |Constant|
