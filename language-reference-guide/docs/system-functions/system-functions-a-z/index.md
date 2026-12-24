@@ -19,7 +19,7 @@ search:
 |[`⎕ARBOUT`](../arbout.md)|Arbitrary Output      |Dyadic function|
 |[`⎕AT`](../at-monadic.md)|Object Attributes for Dyalog|Monadic function|
 |[`⎕AT`](../at-dyadic.md)|Object Attributes for APL2|Dyadic function|
-|[`⎕ATX`](../atx.md)   |Extended Attributes     |Dyadic function|
+|[`⎕ATX`](../atx.md)   |Extended Object Attributes|Dyadic function|
 |[`⎕AV`](../av.md)   |Atomic Vector              |Constant|
 |[`⎕AVU`](../avu.md)  |Atomic Vector Unicode Mapping   |Variable|
 |[`⎕BASE`](../base.md)     |Base Class   |Reference|
