@@ -31,7 +31,8 @@ search:
 |[`⎕CMD`](../cmd-dyadic.md)  |Start a Windows Auxiliary Processor|Dyadic function|
 |[`⎕CR`](../cr.md)     |Canonical Representation of Function|Monadic function|
 |[`⎕CS`](../cs.md)       |Change Namespace|Ambivalent function|
-|[`⎕CSV`](../csv.md)  |Comma Separated Values                               |Ambivalent function|
+|[`⎕CSV`](../csv-monadic.md)  |Import CSV                                           |Monadic function|
+|[`⎕CSV`](../csv-dyadic.md)  |Export CSV                                           |Dyadic function|
 |[`⎕CT`](../ct.md) |Comparison Tolerance         |Variable|
 |[`⎕CY`](../cy-monadic.md)      |Copy Definitions from Workspace|Monadic function|
 |[`⎕CY`](../cy-dyadic.md)      |Copy Objects from Workspace|Dyadic function|

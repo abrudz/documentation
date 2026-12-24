@@ -95,7 +95,7 @@ In the third example, all of the line endings are normalised so the written file
 
 ## File Encodings
 
-<!-- This section is also on csv.md, nget.md, r.md, and shell.md, adapted to each page. A change here might be needed there too. -->
+<!-- This section is also on csv-monadic.md, csv-dyadic.md, nget.md, r.md, and shell.md, adapted to each page. A change here might be needed there too. -->
 
 A file encoding is either the name of an encoding or a byte map.
 

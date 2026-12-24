@@ -317,7 +317,8 @@ nav:
           - '<code>⎕CMD</code>: Start Windows Auxiliary Processor': system-functions/cmd-dyadic.md
           - '<code>⎕CR</code>: Canonical Representation of Function': system-functions/cr.md
           - '<code>⎕CS</code>: Change Namespace': system-functions/cs.md
-          - '<code>⎕CSV</code>: Comma Separated Values': system-functions/csv.md
+          - '<code>⎕CSV</code>: Import CSV': system-functions/csv-monadic.md
+          - '<code>⎕CSV</code>: Export CSV': system-functions/csv-dyadic.md
           - '<code>⎕CT</code>: Comparison Tolerance': system-functions/ct.md
           - '<code>⎕CY</code>: Copy Definitions from Workspace': system-functions/cy-monadic.md
           - '<code>⎕CY</code>: Copy Objects from Workspace': system-functions/cy-dyadic.md

@@ -182,7 +182,8 @@ These are tools to convert between common representations of data.
 |Name    |Description                                             |Form|
 |--------|--------------------------------------------------------|----|
 |[`⎕C`](c.md)    |Case Convert                                           |Ambivalent function|
-|[`⎕CSV`](csv.md)  |Comma Separated Values                               |Ambivalent function|
+|[`⎕CSV`](csv-monadic.md)  |Import CSV                                           |Monadic function|
+|[`⎕CSV`](csv-dyadic.md)  |Export CSV                                           |Dyadic function|
 |[`⎕DR`](dr-monadic.md)   |Query Data Representation    |Monadic function|
 |[`⎕DR`](dr-dyadic.md)   |Transform Data Representation |Dyadic function|
 |[`⎕DT`](dt.md)   |Datetime                                              |Dyadic function|
