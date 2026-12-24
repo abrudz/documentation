@@ -215,3 +215,5 @@ search:
 |[`⎕XSI`](../xsi.md)   |Extended State Indicator |Constant|
 |[`⎕XT`](../xt-monadic.md)   |Query External Variable  |Monadic function|
 |[`⎕XT`](../xt-dyadic.md)   |Associate External Variable|Dyadic function|
+|[`⎕XT`](../query-external-variable.md)   |Query External Variable  |Monadic function|
+|[`⎕XT`](../set-external-variable.md)   |Associate External Variable|Dyadic function|

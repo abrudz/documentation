@@ -503,6 +503,7 @@ nav:
           - '<code>⎕XSI</code>: Extended State Indicator': system-functions/xsi.md
           - '<code>⎕XT</code>: Query External Variable': system-functions/xt-monadic.md
           - '<code>⎕XT</code>: Associate External Variable': system-functions/xt-dyadic.md
+          - '<code>⎕XT</code>: Associate External Variable': system-functions/set-external-variable.md
   - System Commands:
       - System Commands: system-commands/index.md
       - System Commands (A-Z):

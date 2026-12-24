@@ -3,33 +3,19 @@ search:
   exclude: true
 ---
 
-# <span>External Variable</span> `⎕XT`
+# <span>External Variables</span> `⎕XT`
 
-`⎕XT` deals with external variables, whose values are stored in files instead of in the workspace.
+## Dyadic `⎕XT` means
 
-## Query External Variable
-
-[Monadic `⎕XT`](xt-monadic.md) returns the file that is associated with an external variable:
-
+[Associate External Variable](./set-external-variable.md)
 ```apl
-      'array.dxv' ⎕XT 'V'
-      ⎕XT 'V'
-array.dxv
+      'EXT\ARRAY' ⎕XT 'V'
 ```
 
-## Associate External Variable
+## Monadic `⎕XT` means
 
-[Dyadic `⎕XT`](xt-dyadic.md) associates a variable with a file, which keeps the value when the variable is expunged:
-
+[Query External Variable](./query-external-variable.md)
 ```apl
-      V←⍳5
-      ⎕EX 'V'
-      'array.dxv' ⎕XT 'F'
-      F
-1 2 3 4 5
+      ⎕XT'V'
+EXT\ARRAY
 ```
-
-<!-- Hidden search keywords -->
-<div style="display: none;">
-  ⎕XT XT
-</div>
