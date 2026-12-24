@@ -226,7 +226,8 @@ These are APL interfaces to various facilities outside Dyalog.
 |--------|--------------------------------------------------------|----|
 |[`⎕CMD`](execute-windows-command.md)  |Execute the Windows Command Processor or another program[†](#archaic-and-deprecated)|Monadic function|
 |[`⎕CMD`](start-windows-auxiliary-processor.md)  |Start a Windows Auxiliary Processor[†](#archaic-and-deprecated)|Dyadic function|
-|[`⎕MAP`](map.md)  |Map a file                                              |Ambivalent function|
+|[`⎕MAP`](map-monadic.md)  |Map Array File                                          |Monadic function|
+|[`⎕MAP`](map-dyadic.md)  |Map Raw Data File                                       |Dyadic function|
 |[`⎕NA`](na.md)   |Declare a DLL function                                  |Ambivalent function|
 |[`⎕R`](r.md)    |Replace                                                 |Dyadic operator|
 |[`⎕S`](s.md)    |Search                                                  |Dyadic operator|
