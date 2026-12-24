@@ -49,7 +49,7 @@ search:
 |[`⎕ED`](../ed.md)     |Edit one or more objects|Ambivalent function|
 |[`⎕EM`](../em.md)       |Event Messages                                  |Monadic function|
 |[`⎕EN`](../en.md)       |Event Number          |Constant|
-|[`⎕EX`](../ex.md)     |Expunge objects         |Monadic function|
+|[`⎕EX`](../ex.md)     |Expunge Objects         |Monadic function|
 |[`⎕EXCEPTION`](../exception.md)|Reports the most recent Microsoft .NET Exception|Reference|
 |[`⎕EXPORT`](../export-monadic.md)|Query Export Type    |Monadic function|
 |[`⎕EXPORT`](../export-dyadic.md)|Set Export Type      |Dyadic function|

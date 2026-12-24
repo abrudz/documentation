@@ -34,7 +34,7 @@ These provide information on, and control, the current workspace and its content
 |---------|-------------------------|-----|
 |[`⎕AT`](at.md)     |Object Attributes[†](#archaic-and-deprecated)|Ambivalent function|
 |[`⎕ATX`](atx.md)   |Extended Attributes     |Dyadic function|
-|[`⎕EX`](ex.md)     |Expunge objects         |Monadic function|
+|[`⎕EX`](ex.md)     |Expunge Objects         |Monadic function|
 |[`⎕LX`](lx.md)    |Latent Expression        |Variable|
 |[`⎕NC`](nc.md)    |Name Classification      |Monadic function|
 |[`⎕NL`](nl.md)    |Name List                |Monadic function|
@@ -51,7 +51,7 @@ These are tools that allow you perform development environment actions under pro
 |----------|------------------------|-----|
 |[`⎕CR`](cr.md)     |Canonical Representation of Function[†](#archaic-and-deprecated)|Monadic function|
 |[`⎕ED`](ed.md)     |Edit one or more objects|Ambivalent function|
-|[`⎕EX`](ex.md)     |Expunge objects         |Monadic function|
+|[`⎕EX`](ex.md)     |Expunge Objects         |Monadic function|
 |[`⎕FX`](fx.md)     |Fix definition[†](#archaic-and-deprecated)|Monadic function|
 |[`⎕LOCK`](lock.md)   |Lock a function       |Ambivalent function|
 |[`⎕MONITOR`](monitor-monadic.md)|Query Monitor Controls|Monadic function|
