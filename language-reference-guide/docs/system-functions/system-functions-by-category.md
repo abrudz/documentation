@@ -415,6 +415,8 @@ These are archaic or deprecated facilities that are retained for backwards compa
 |[`⎕AT`](at-dyadic.md)|Object Attributes for APL2|Dyadic function|`⎕ATX` supports many more attributes|
 |[`⎕CMD`](cmd-monadic.md)  |Call Windows Command Processor|Monadic function|`⎕SHELL` is interruptible, can separate output streams, and has lots of advanced options|
 |[`⎕CMD`](cmd-dyadic.md)  |Start a Windows Auxiliary Processor|Dyadic function|DLL/shared libraries via `⎕NA`|
+|[`⎕EXPORT`](export-monadic.md)|Query Export Type    |Monadic function|Use full (absolute or relative) namespace paths|
+|[`⎕EXPORT`](export-dyadic.md)|Set Export Type      |Dyadic function|Use full (absolute or relative) namespace paths|
 
 ## System Variables
 
